@@ -1,0 +1,10 @@
+* {box-sizing: border-box}
+body {margin: 0; background: #f4f1e9; color: #252d2b; font: 17px/1.5 'DM Sans', system-ui, sans-serif}
+main {width: min(680px, 92%); margin: 9vh auto}
+h1 {font: 500 clamp(3rem,9vw,5rem)/1 Georgia, serif; margin: 0 0 2rem; letter-spacing: -.05em}
+label, h2 {font-size: 1rem; font-weight: 650}
+textarea {display: block; resize: vertical; width: 100%; min-height: 105px; padding: 14px; margin: 8px 0; font: inherit; border: 1px solid #7f8983; border-radius: 8px; background: #fffefa}
+button {padding: .65rem 1.6rem; background: #22584c; color: white; border: 0; border-radius: 6px; font: inherit; cursor: pointer}
+button:disabled {opacity: .6}
+section {border-top: 1px solid #a6afa7; margin-top: 2rem}
+#answer {white-space: pre-wrap; overflow-wrap: anywhere}

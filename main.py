@@ -1,21 +1,35 @@
 import json
+import hashlib
 import logging
 import os
+import re
+import secrets
 from collections import OrderedDict
-from contextlib import aclosing
+from contextlib import aclosing, asynccontextmanager
+from time import monotonic
 from typing import Annotated
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import PlainTextResponse, RedirectResponse, StreamingResponse
+from fastapi.responses import JSONResponse, PlainTextResponse, RedirectResponse, StreamingResponse
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints, ValidationError
 
-from providers import MODELS, ProviderError, stream_model
+from limits import RequestLimits
+from providers import MODELS, ProviderError, make_client, stream_model
 
-app = FastAPI(title="M1 LLM service")
+@asynccontextmanager
+async def lifespan(app):
+    async with make_client() as client:
+        app.state.upstream = client
+        yield
+
+
+app = FastAPI(title="M1 LLM service", lifespan=lifespan)
+app.add_middleware(RequestLimits)
 if origin := os.getenv("CHAT_PAGE_ORIGIN"):
     app.add_middleware(CORSMiddleware, allow_origins=[origin], allow_methods=["POST"],
-                       allow_headers=["Content-Type"])
+                       allow_headers=["Content-Type", "X-Chat-Session"])
 log = logging.getLogger("uvicorn.error")
 cache = OrderedDict()
 InputText = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=8000)]
@@ -36,6 +50,11 @@ class Payment(BaseModel):
     date: str | None
 
 
+@app.exception_handler(RequestValidationError)
+async def invalid_request(request, exc):
+    return JSONResponse({"detail": "Invalid request. Check the JSON fields and input length."}, 422)
+
+
 @app.get("/", include_in_schema=False)
 async def home():
     return RedirectResponse("/docs")
@@ -47,14 +66,22 @@ async def health():
 
 
 @app.post("/chat", response_class=PlainTextResponse)
-async def chat(request: Chat):
+async def chat(request: Chat, http: Request):
     message = request.message
-    if message in cache:
-        cache.move_to_end(message)
-        provider, answer = cache[message]
+    session = http.headers.get("x-chat-session") or http.cookies.get("m1_session", "")
+    new_session = not re.fullmatch(r"[0-9a-f]{32}", session)
+    if new_session:
+        session = secrets.token_hex(16)
+    key = (http.state.client_bucket, session, hashlib.sha256(message.encode()).digest())
+    now = monotonic()
+    for expired in [k for k, entry in cache.items() if entry[0] <= now]:
+        del cache[expired]
+    if key in cache:
+        cache.move_to_end(key)
+        _, provider, answer = cache[key]
         return PlainTextResponse(answer, headers={"X-Cache": "HIT", "X-Provider": provider})
     for provider in MODELS:
-        stream = stream_model(provider, message)
+        stream = stream_model(provider, message, http.app.state.upstream)
         try:
             first = await anext(stream)
         except (ProviderError, StopAsyncIteration) as exc:
@@ -69,17 +96,22 @@ async def chat(request: Chat):
                 async for chunk in stream:
                     chunks.append(chunk)
                     yield chunk
-                cache[message] = (provider, "".join(chunks))
+                cache[key] = (monotonic() + 300, provider, "".join(chunks))
                 if len(cache) > 128:
                     cache.popitem(last=False)
 
-        return StreamingResponse(body(), media_type="text/plain",
-                                 headers={"X-Cache": "MISS", "X-Provider": provider})
+        response = StreamingResponse(body(), media_type="text/plain",
+                                     headers={"X-Cache": "MISS", "X-Provider": provider})
+        if new_session:
+            response.set_cookie("m1_session", session, max_age=300, httponly=True,
+                                secure=http.url.scheme == "https" or os.getenv("RENDER") == "true",
+                                samesite="strict", path="/chat")
+        return response
     raise HTTPException(503, "All chat providers are unavailable.")
 
 
 @app.post("/extract", response_model=Payment)
-async def extract(request: Extraction):
+async def extract(request: Extraction, http: Request):
     prompt = (
         "Extract one payment from the supplied text. Return only a JSON object with keys "
         "name (payer), amount (number), date (as written). Use null for missing fields. "
@@ -87,7 +119,7 @@ async def extract(request: Extraction):
     )
     for provider in MODELS:
         try:
-            raw = "".join([part async for part in stream_model(provider, prompt)]).strip()
+            raw = "".join([part async for part in stream_model(provider, prompt, http.app.state.upstream)]).strip()
             if raw.startswith("```") and raw.endswith("```"):
                 raw = raw.split("\n", 1)[-1][:-3].strip()
             return Payment.model_validate_json(raw)

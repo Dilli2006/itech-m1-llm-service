@@ -1,10 +1,13 @@
 import json
 import os
+from pathlib import Path
+from time import monotonic
 
 import httpx
 from dotenv import load_dotenv
 
-load_dotenv()
+if os.getenv("RENDER") != "true":
+    load_dotenv(Path(__file__).with_name(".env"), interpolate=False)
 
 MODELS = {
     "gemini": "gemini-3.5-flash-lite",
@@ -15,6 +18,7 @@ ENDPOINTS = {
     "groq": "https://api.groq.com/openai/v1/chat/completions",
     "nvidia": "https://integrate.api.nvidia.com/v1/chat/completions",
 }
+cooldowns = {}
 
 
 class ProviderError(Exception):
@@ -25,7 +29,14 @@ def model_name(provider):
     return os.getenv(f"{provider.upper()}_MODEL") or MODELS[provider]
 
 
-async def stream_model(provider, prompt):
+def make_client():
+    return httpx.AsyncClient(timeout=httpx.Timeout(20, connect=5), trust_env=False,
+                             limits=httpx.Limits(max_connections=4, max_keepalive_connections=4))
+
+
+async def stream_model(provider, prompt, client):
+    if cooldowns.get(provider, 0) > monotonic():
+        raise ProviderError("provider cooling down")
     key = os.getenv(f"{provider.upper()}_API_KEY")
     if not key:
         raise ProviderError("missing key")
@@ -44,37 +55,41 @@ async def stream_model(provider, prompt):
             payload["reasoning_effort"] = "low"
 
     try:
-        async with httpx.AsyncClient(timeout=httpx.Timeout(45, connect=8)) as client:
-            async with client.stream("POST", url, headers=headers, json=payload) as response:
-                response.raise_for_status()
-                emitted = False
-                finished = False
-                async for line in response.aiter_lines():
-                    if not line.startswith("data:"):
-                        continue
-                    data = line[5:].strip()
-                    if data == "[DONE]":
-                        break
-                    event = json.loads(data)
-                    if "error" in event:
-                        raise ProviderError("upstream stream error")
-                    if provider == "gemini":
-                        for choice in event.get("candidates", []):
-                            for part in choice.get("content", {}).get("parts", []):
-                                if part.get("text") and not part.get("thought"):
-                                    emitted = True
-                                    yield part["text"]
-                            finished |= choice.get("finishReason") == "STOP"
-                    else:
-                        for choice in event.get("choices", []):
-                            content = choice.get("delta", {}).get("content")
-                            if content:
+        async with client.stream("POST", url, headers=headers, json=payload) as response:
+            response.raise_for_status()
+            emitted = False
+            finished = False
+            async for line in response.aiter_lines():
+                if not line.startswith("data:"):
+                    continue
+                data = line[5:].strip()
+                if data == "[DONE]":
+                    break
+                event = json.loads(data)
+                if "error" in event:
+                    raise ProviderError("upstream stream error")
+                if provider == "gemini":
+                    for choice in event.get("candidates", []):
+                        for part in choice.get("content", {}).get("parts", []):
+                            if part.get("text") and not part.get("thought"):
                                 emitted = True
-                                yield content
-                            finished |= choice.get("finish_reason") == "stop"
-                if not (emitted and finished):
-                    raise ProviderError("incomplete response")
+                                yield part["text"]
+                        finished |= choice.get("finishReason") == "STOP"
+                else:
+                    for choice in event.get("choices", []):
+                        content = choice.get("delta", {}).get("content")
+                        if content:
+                            emitted = True
+                            yield content
+                        finished |= choice.get("finish_reason") == "stop"
+            if not (emitted and finished):
+                raise ProviderError("incomplete response")
     except httpx.HTTPStatusError as exc:
+        if exc.response.status_code in (401, 403, 429) or exc.response.status_code >= 500:
+            cooldowns[provider] = monotonic() + 30
         raise ProviderError(f"HTTP {exc.response.status_code}") from None
+    except httpx.TransportError as exc:
+        cooldowns[provider] = monotonic() + 15
+        raise ProviderError(type(exc).__name__) from None
     except (httpx.RequestError, ValueError, TypeError, AttributeError) as exc:
         raise ProviderError(type(exc).__name__) from None

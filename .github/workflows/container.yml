@@ -10,6 +10,7 @@ jobs:
       - name: Build and start the container
         run: |
           docker build -t m1-llm-service .
+          docker run --rm -v "$PWD/test_security.py:/app/test_security.py:ro" m1-llm-service python -m unittest -v test_security
           docker run -d --name m1 -p 8000:8000 m1-llm-service
       - name: Check server and API routes
         run: |

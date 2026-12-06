@@ -1,5 +1,6 @@
 *
 !main.py
 !providers.py
+!limits.py
 !requirements.txt
 !Dockerfile

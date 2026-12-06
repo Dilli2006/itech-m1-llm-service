@@ -23,7 +23,15 @@ Open [the local API explorer](http://localhost:8000/docs) to try either request.
 | `POST /extract` | `{"text":"Rahul paid 500 rupees on 3 Dec"}` | `{"name":"Rahul","amount":500,"date":"3 Dec"}`. Missing fields use JSON null. |
 | `GET /health` | None | `{"status":"ok"}` |
 
-The last 128 completed chat answers are cached in memory per server process. An identical message returns `X-Cache: HIT`. Restarting clears the cache. Chat switches providers before the first text arrives. A mid-answer failure ends the stream and leaves that partial answer out of the cache. Extraction validates the full JSON object before returning it and retries the next provider on invalid output. If every provider fails before a response is committed, the API returns HTTP 503.
+Chat caches up to 128 completed answers. Each entry is reusable for five minutes by the same session and client network address. The demo generates a random session per page load. API clients can retain the session cookie or send a random 32-character lowercase hexadecimal `X-Chat-Session`. Repeating a message within the session returns `X-Cache: HIT`. Extraction results are never cached.
+
+Chat falls back before the first text arrives. A mid-answer failure ends the stream and leaves the partial answer out of the cache. Extraction retries the next provider on invalid output. Unavailable or throttled providers get a short cooldown. If all providers fail before a response starts, the API returns HTTP 503.
+
+## Public demo limits
+
+Both endpoints share rolling limits of 10 POST requests per client network address per minute, 40 per service per minute, and 300 per service per hour. HTTP 429 includes `Retry-After`. Four simultaneous requests can use the model routes. When all four slots are occupied, new requests receive HTTP 503 immediately. Each body is limited to 64 KiB and 10 seconds to upload. Processing and streaming have a combined 90-second deadline.
+
+The single Render worker owns these counters and the pooled provider connections. Restarts reset the counters. The hourly cap counts requests, and one request can try up to three providers. Shared networks share the client rate limit. Distributed traffic can still exhaust the demo's common allowance. Scaling to multiple workers or instances requires a shared quota store first. Use provider-side spending limits when enabling paid model usage.
 
 ## Measured latency
 
