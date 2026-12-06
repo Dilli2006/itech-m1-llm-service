@@ -7,7 +7,10 @@ import httpx
 from dotenv import load_dotenv
 
 if os.getenv("RENDER") != "true":
-    load_dotenv(Path(__file__).with_name(".env"), interpolate=False)
+    env_file = Path(__file__).with_name(".env")
+    if os.name == "nt" and os.getenv("LOCALAPPDATA") and not env_file.is_file():
+        env_file = Path(os.environ["LOCALAPPDATA"]) / "ITECH-M1-Secrets" / "service.env"
+    load_dotenv(env_file, interpolate=False)
 
 MODELS = {
     "gemini": "gemini-3.5-flash-lite",

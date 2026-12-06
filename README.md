@@ -10,6 +10,8 @@ A small FastAPI server streams chat answers and extracts payment details from fr
 
 Use Python 3.10 or later. Copy `.env.example` to `.env` and supply the three provider keys. To choose a different model, set `GEMINI_MODEL`, `GROQ_MODEL`, or `NVIDIA_MODEL`.
 
+On this Windows laptop the credentials live outside OneDrive at `%LOCALAPPDATA%\ITECH-M1-Secrets\service.env`. Local startup reads that file when the repository has no `.env`. Render reads its configured service environment.
+
 ```sh
 python -m pip install -r requirements.txt
 python -m uvicorn main:app --port 8000
@@ -49,6 +51,8 @@ One uncached request per provider on 6 December 2026. All three answered “In o
 docker build -t m1-llm-service .
 docker run --rm --env-file .env -p 8000:8000 m1-llm-service
 ```
+
+On this laptop use `--env-file "$env:LOCALAPPDATA\ITECH-M1-Secrets\service.env"` in PowerShell.
 
 ## Render
 
