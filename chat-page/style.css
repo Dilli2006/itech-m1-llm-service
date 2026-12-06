@@ -1,10 +1,41 @@
-* {box-sizing: border-box}
-body {margin: 0; background: #f4f1e9; color: #252d2b; font: 17px/1.5 'DM Sans', system-ui, sans-serif}
-main {width: min(680px, 92%); margin: 9vh auto}
-h1 {font: 500 clamp(3rem,9vw,5rem)/1 Georgia, serif; margin: 0 0 2rem; letter-spacing: -.05em}
-label, h2 {font-size: 1rem; font-weight: 650}
-textarea {display: block; resize: vertical; width: 100%; min-height: 105px; padding: 14px; margin: 8px 0; font: inherit; border: 1px solid #7f8983; border-radius: 8px; background: #fffefa}
-button {padding: .65rem 1.6rem; background: #22584c; color: white; border: 0; border-radius: 6px; font: inherit; cursor: pointer}
-button:disabled {opacity: .6}
-section {border-top: 1px solid #a6afa7; margin-top: 2rem}
-#answer {white-space: pre-wrap; overflow-wrap: anywhere}
+:root{color-scheme:light;--ink:#1c2539;--muted:#566174;--blue:#324fc3;--line:#d8dee9;--paper:#f7f8fc}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 "Inter","Segoe UI",sans-serif}
+header{border-bottom:1px solid var(--line);background:white}
+.bar{max-width:1080px;margin:auto;padding:17px 28px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px;font-weight:650;letter-spacing:-.035em;font-size:19px}
+.brand b{background:var(--ink);color:white;border-radius:8px;padding:5px 8px;letter-spacing:-.08em;font:700 16px/1.45 ui-monospace,monospace}
+a{color:var(--muted);font-size:14px;text-underline-offset:4px}
+main{width:min(780px,calc(100% - 40px));margin:clamp(30px,6vh,66px) auto 30px}
+button,textarea{font:inherit}button{cursor:pointer}
+.switch{display:inline-flex;gap:3px;padding:4px;background:#e7eaf3;border-radius:10px}
+.switch button{border:0;background:transparent;color:#465268;padding:7px 15px;font-size:14px;font-weight:600;border-radius:7px}
+.switch [aria-pressed=true]{background:white;color:var(--blue);box-shadow:0 1px 4px #202a421c}
+.intro{display:flex;align-items:center;justify-content:space-between;gap:22px;margin:30px 0 25px}
+h1{font:500 clamp(42px,6vw,66px)/1.04 Georgia,serif;letter-spacing:-.055em;margin:0}
+h1 span{color:var(--blue)}
+.intro p{margin:12px 0 0;color:var(--muted)}
+.graphic{width:102px;height:76px;display:flex;align-items:center;justify-content:center;gap:5px;transform:skewY(-10deg);flex:none}
+.graphic i{width:7px;height:20%;background:#7487de;border-radius:6px}
+.graphic i:nth-child(2n){height:46%}.graphic i:nth-child(3n){height:72%;background:#5069d0}.graphic i:nth-child(4){height:96%;background:var(--blue)}
+form,#result{background:white;border:1px solid var(--line);border-radius:16px;padding:22px 24px;box-shadow:0 5px 18px #222d4b07}
+form:focus-within{border-color:#8b9ada}
+label,h2{font-size:15px;font-weight:650;margin:0}
+textarea{display:block;width:100%;min-height:104px;resize:vertical;margin:10px 0 12px;padding:5px 0;color:var(--ink);line-height:1.55;border:0;background:transparent}
+textarea::placeholder{color:#697489}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.actions{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid #ebedf4;padding-top:14px}
+.hint,.examples>span,footer{font-size:13px;color:var(--muted)}
+#send{background:var(--blue);color:white;border:0;border-radius:8px;padding:9px 17px;font-weight:600}
+#send:hover{background:#253fa9}#send span{margin-left:8px}
+button:disabled{opacity:.6;cursor:wait}
+.examples{margin:19px 0;display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+#examples{display:flex;flex-wrap:wrap;gap:7px}
+#examples button{border:1px solid var(--line);border-radius:20px;background:white;color:#354264;padding:5px 12px;font-size:13px}
+#examples button:hover{border-color:#92a0df;color:var(--blue)}
+#status{font-size:14px;color:var(--muted)}#status:empty{display:none}
+#result{margin-top:16px}#answer{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:10px}
+#answer.json{font:15px/1.6 ui-monospace,monospace}
+footer{display:flex;align-items:center;flex-wrap:wrap;gap:9px;border-top:1px solid var(--line);padding-top:15px;margin-top:32px}
+footer span{margin-right:8px}footer i{font-style:normal;color:#687698}
+@media(max-width:520px){.bar{padding:14px 20px}.graphic{display:none}.intro{margin:24px 0 20px}form,#result{padding:17px}.hint{display:none}.actions{justify-content:flex-end}.examples{align-items:flex-start;flex-direction:column}footer{gap:6px}}

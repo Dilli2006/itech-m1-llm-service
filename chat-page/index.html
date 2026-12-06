@@ -3,14 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>M1 Chat</title>
+  <title>Language Lab · M1</title>
   <link rel="stylesheet" href="style.css">
   <script src="config.js" defer></script>
+  <script src="chat.js" defer></script>
 </head>
-<body><main>
-  <h1>M1 Chat</h1>
-  <form><label for="message">Your question</label><textarea id="message" required maxlength="8000"></textarea><button>Send</button></form>
+<body>
+<header><div class="bar"><div class="brand"><b>M1</b> Language Lab</div><a id="docs" hidden>API docs ↗</a></div></header>
+<main>
+  <div class="switch" role="group" aria-label="Workspace mode">
+    <button type="button" id="chat" aria-pressed="true">Chat</button>
+    <button type="button" id="extract" aria-pressed="false">Extract payment</button>
+  </div>
+  <div class="intro">
+    <div><h1>Ask a question<span>.</span></h1><p id="description">Send a prompt and watch the answer arrive as it’s written.</p></div>
+    <div class="graphic" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <form>
+    <label for="message">Your question</label>
+    <textarea id="message" required maxlength="8000" placeholder="What would you like to know?"></textarea>
+    <div class="actions"><span class="hint">Ctrl / ⌘ + Enter to send</span><button id="send">Send <span aria-hidden="true">↗</span></button></div>
+  </form>
+  <div class="examples"><span>Try an example</span><div id="examples"></div></div>
   <p id="status" role="status"></p>
-  <section hidden><h2>Answer</h2><div id="answer"></div></section>
+  <section hidden id="result" aria-labelledby="result-title"><h2 id="result-title">Answer</h2><div id="answer"></div></section>
+  <footer><span>Provider fallback</span> Gemini <i>→</i> Groq <i>→</i> NVIDIA</footer>
 </main>
-<script src="chat.js" defer></script></body></html>
+</body></html>
