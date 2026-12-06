@@ -13,5 +13,6 @@ jobs:
           docker run -d --name m1 -p 8000:8000 m1-llm-service
       - name: Check server and API routes
         run: |
-          curl --retry 10 --retry-connrefused --retry-delay 1 -fsS http://localhost:8000/health | jq -e '.status == "ok"'
+          curl --retry 15 --retry-all-errors --retry-delay 1 -fsS -o /tmp/health.json http://localhost:8000/health || { docker logs m1; exit 1; }
+          jq -e '.status == "ok"' /tmp/health.json
           curl -fsS http://localhost:8000/openapi.json | jq -e '.paths["/chat"].post and .paths["/extract"].post'
