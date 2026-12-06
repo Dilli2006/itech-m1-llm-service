@@ -1,0 +1,17 @@
+name: Container smoke test
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and start the container
+        run: |
+          docker build -t m1-llm-service .
+          docker run -d --name m1 -p 8000:8000 m1-llm-service
+      - name: Check server and API routes
+        run: |
+          curl --retry 10 --retry-connrefused --retry-delay 1 -fsS http://localhost:8000/health | jq -e '.status == "ok"'
+          curl -fsS http://localhost:8000/openapi.json | jq -e '.paths["/chat"].post and .paths["/extract"].post'
