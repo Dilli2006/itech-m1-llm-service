@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M1 Chat</title>
+  <style>
+    * {box-sizing: border-box}
+    body {margin: 0; background: #f4f1e9; color: #252d2b; font: 17px/1.5 'DM Sans', system-ui, sans-serif}
+    main {width: min(680px, 92%); margin: 9vh auto}
+    h1 {font: 500 clamp(3rem,9vw,5rem)/1 Georgia, serif; margin: 0 0 2rem; letter-spacing: -.05em}
+    label, h2 {font-size: 1rem; font-weight: 650}
+    textarea {display: block; resize: vertical; width: 100%; min-height: 105px; padding: 14px; margin: 8px 0; font: inherit; border: 1px solid #7f8983; border-radius: 8px; background: #fffefa}
+    button {padding: .65rem 1.6rem; background: #22584c; color: white; border: 0; border-radius: 6px; font: inherit; cursor: pointer}
+    button:disabled {opacity: .6}
+    section {border-top: 1px solid #a6afa7; margin-top: 2rem}
+    #answer {white-space: pre-wrap; overflow-wrap: anywhere}
+  </style>
+  <script src="config.js" defer></script>
+</head>
+<body><main>
+  <h1>M1 Chat</h1>
+  <form><label for="message">Your question</label><textarea id="message" required maxlength="8000"></textarea><button>Send</button></form>
+  <p id="status" role="status"></p>
+  <section hidden><h2>Answer</h2><div id="answer"></div></section>
+</main>
+<script>
+  const form = document.querySelector('form');
+  const button = form.querySelector('button');
+  const statusLine = document.querySelector('#status');
+  const answer = document.querySelector('#answer');
+  let first = true;
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const message = document.querySelector('#message').value.trim();
+    if (!message) return;
+    button.disabled = true;
+    answer.textContent = '';
+    answer.parentElement.hidden = true;
+    statusLine.textContent = first ? 'Waking up the server, please wait' : 'Waiting for an answer…';
+    try {
+      const response = await fetch(chatURL, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({message})});
+      if (!response.ok) throw new Error('Request failed');
+      first = false;
+      const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
+      while (true) {
+        const {done, value} = await reader.read();
+        if (done) break;
+        answer.parentElement.hidden = false;
+        statusLine.textContent = '';
+        answer.append(document.createTextNode(value));
+      }
+      statusLine.textContent = 'Answer complete.';
+    } catch {
+      statusLine.textContent = 'The request was interrupted. Please try again.';
+    } finally {
+      button.disabled = false;
+    }
+  });
+</script></body></html>

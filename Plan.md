@@ -21,9 +21,9 @@ Send the same prompt directly to each provider with the cache bypassed. Time eac
 
 | Provider | Model tested | Time to complete answer (seconds) |
 | --- | --- | --- |
-| Gemini | Pending | Pending |
-| Groq | Pending | Pending |
-| NVIDIA | Pending | Pending |
+| Gemini | gemini-3.5-flash-lite | 0.69 |
+| Groq | openai/gpt-oss-20b | 0.57 |
+| NVIDIA | nvidia/nemotron-3.5-bolt-e4b | 0.94 |
 
 ## Render settings
 
@@ -38,6 +38,8 @@ Send the same prompt directly to each provider with the cache bypassed. Time eac
 If Render asks for a credit card, contact the instructor on Discord before entering card details. For a deployment blocker, share the error message on Discord with any credentials removed.
 
 ## Submission checklist
+
+Ready to submit: [public repository](https://github.com/Dilli2006/itech-m1-llm-service), [live Render service](https://dilli-m1-llm-service-3vib.onrender.com), and [README with measured latency](https://github.com/Dilli2006/itech-m1-llm-service#measured-latency). The live API passed chat, cache, and extraction checks. The Docker image built and ran on [GitHub Actions](https://github.com/Dilli2006/itech-m1-llm-service/actions/runs/47621257785). A local Docker runtime was unavailable.
 
 - [ ] Submit the GitHub repository link after pushing all code and the locally tested Dockerfile.
 - [ ] Submit the live Render URL after checking both endpoints.

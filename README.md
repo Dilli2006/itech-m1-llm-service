@@ -2,6 +2,8 @@
 
 A small FastAPI server streams chat answers and extracts payment details from free text. Both endpoints try Gemini, Groq, and NVIDIA in that order. Open the server root for interactive API documentation.
 
+[Try the live API](https://dilli-m1-llm-service-3vib.onrender.com/docs) · [Check service health](https://dilli-m1-llm-service-3vib.onrender.com/health)
+
 ## Run locally
 
 Use Python 3.10 or later. Copy `.env.example` to `.env` and supply the three provider keys. To choose a different model, set `GEMINI_MODEL`, `GROQ_MODEL`, or `NVIDIA_MODEL`.

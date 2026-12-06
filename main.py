@@ -1,16 +1,21 @@
 import json
 import logging
+import os
 from collections import OrderedDict
 from contextlib import aclosing
 from typing import Annotated
 
 from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import PlainTextResponse, RedirectResponse, StreamingResponse
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints, ValidationError
 
 from providers import MODELS, ProviderError, stream_model
 
 app = FastAPI(title="M1 LLM service")
+if origin := os.getenv("CHAT_PAGE_ORIGIN"):
+    app.add_middleware(CORSMiddleware, allow_origins=[origin], allow_methods=["POST"],
+                       allow_headers=["Content-Type"])
 log = logging.getLogger("uvicorn.error")
 cache = OrderedDict()
 InputText = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=8000)]
