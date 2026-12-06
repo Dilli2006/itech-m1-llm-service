@@ -7,6 +7,8 @@ services:
     startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /health
     envVars:
+      - key: CHAT_PAGE_ORIGIN
+        value: https://dilli-itech-m1-chat.vercel.app
       - key: GEMINI_API_KEY
         sync: false
       - key: GROQ_API_KEY

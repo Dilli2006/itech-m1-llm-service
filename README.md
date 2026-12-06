@@ -4,6 +4,8 @@ A small FastAPI server streams chat answers and extracts payment details from fr
 
 [Try the live API](https://dilli-m1-llm-service-3vib.onrender.com/docs) · [Check service health](https://dilli-m1-llm-service-3vib.onrender.com/health)
 
+[Open the bonus chat page](https://dilli-itech-m1-chat.vercel.app). The Vercel build reads the public backend address from `RENDER_URL`. The backend permits browser requests from this page through `CHAT_PAGE_ORIGIN`.
+
 ## Run locally
 
 Use Python 3.10 or later. Copy `.env.example` to `.env` and supply the three provider keys. To choose a different model, set `GEMINI_MODEL`, `GROQ_MODEL`, or `NVIDIA_MODEL`.

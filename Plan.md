@@ -47,6 +47,6 @@ Ready to submit: [public repository](https://github.com/Dilli2006/itech-m1-llm-s
 
 ## Optional bonus after M1 is deployed
 
-- [ ] Create a Vercel chat page with a text box, a Send button, and a streamed answer.
-- [ ] Read the Render URL from a Vercel environment variable. Keep provider keys on the backend and restrict FastAPI CORS to the Vercel page's origin.
+- [x] Create a [Vercel chat page](https://dilli-itech-m1-chat.vercel.app) with a text box, a Send button, and a streamed answer.
+- [x] Read the Render URL from a Vercel environment variable. Keep provider keys on the backend and restrict FastAPI CORS to the Vercel page's origin.
 - [ ] Display “Waking up the server, please wait” during the first request. Test the page against the live backend, then include the Vercel URL in the submission.
