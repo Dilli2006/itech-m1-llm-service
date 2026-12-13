@@ -1,0 +1,4376 @@
+[
+  {
+    "id": 1,
+    "variant": "baseline",
+    "type": "text",
+    "page": 1,
+    "query": "What three kinds of outputs can an AI system generate under the framework definition?",
+    "pages": [
+      1,
+      6,
+      15,
+      5,
+      5
+    ],
+    "cited": [
+      1
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "An AI system can generate predictions, recommendations, or decisions as outputs. [p.1]",
+    "seconds": 1.583,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1035,
+        "output": 73
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 2,
+    "variant": "baseline",
+    "type": "text",
+    "page": 2,
+    "query": "Which two components form the framework's composite measure of risk?",
+    "pages": [
+      2,
+      14,
+      8,
+      10,
+      15
+    ],
+    "cited": [
+      2
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The framework's composite measure of risk is formed by an event\u2019s probability of occurring and the magnitude or degree of the consequences of the corresponding event. [p.2]",
+    "seconds": 1.355,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1225,
+        "output": 94
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 3,
+    "variant": "baseline",
+    "type": "text",
+    "page": 3,
+    "query": "Define risk tolerance in terms of an organization's readiness.",
+    "pages": [
+      3,
+      3,
+      3,
+      12,
+      3
+    ],
+    "cited": [
+      3
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Risk tolerance refers to an organization's or AI actor's readiness to bear risk in order to achieve objectives. [p.3]",
+    "seconds": 1.107,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 992,
+        "output": 96
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 4,
+    "variant": "baseline",
+    "type": "text",
+    "page": 4,
+    "query": "Which pair forms its base?",
+    "pages": [
+      4,
+      7,
+      1,
+      2,
+      1
+    ],
+    "cited": [
+      4
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Valid and Reliable forms the base for other trustworthiness characteristics. [p.4]",
+    "seconds": 1.319,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1036,
+        "output": 74
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 5,
+    "variant": "baseline",
+    "type": "text",
+    "page": 5,
+    "query": "What kind of test sets should be used when measuring accuracy?",
+    "pages": [
+      5,
+      5,
+      14,
+      4,
+      6
+    ],
+    "cited": [
+      5
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Accuracy measurements should always be paired with clearly defined and realistic test sets that are representative of the conditions of expected use. [p.5]",
+    "seconds": 1.494,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1230,
+        "output": 90
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 6,
+    "variant": "baseline",
+    "type": "text",
+    "page": 6,
+    "query": "What does explainability represent in the AI RMF?",
+    "pages": [
+      11,
+      6,
+      6,
+      6,
+      6
+    ],
+    "cited": [
+      6
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Explainability represents a representation of the mechanisms underlying AI systems' operation. [p.6]",
+    "seconds": 0.923,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 977,
+        "output": 68
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 7,
+    "variant": "baseline",
+    "type": "text",
+    "page": 7,
+    "query": "What three major categories of AI bias does NIST identify?",
+    "pages": [
+      7,
+      7,
+      7,
+      2,
+      4
+    ],
+    "cited": [
+      7
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The three major categories of AI bias identified by NIST are systemic, computational and statistical, and human-cognitive. [p.7]",
+    "seconds": 1.722,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 990,
+        "output": 77
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 8,
+    "variant": "baseline",
+    "type": "text",
+    "page": 8,
+    "query": "How often should organizations evaluate whether the framework improved their ability to manage AI risks?",
+    "pages": [
+      8,
+      2,
+      8,
+      15,
+      4
+    ],
+    "cited": [
+      8
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Organizations are encouraged to periodically evaluate whether the framework has improved their ability to manage AI risks. [p.8]",
+    "seconds": 1.389,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 968,
+        "output": 87
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 9,
+    "variant": "baseline",
+    "type": "text",
+    "page": 9,
+    "query": "Name its four functions.",
+    "pages": [
+      9,
+      9,
+      7,
+      1,
+      13
+    ],
+    "cited": [
+      9
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The four functions are GOVERN, MAP, MEASURE, and MANAGE. [p.9]",
+    "seconds": 1.207,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1250,
+        "output": 71
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 10,
+    "variant": "baseline",
+    "type": "text",
+    "page": 10,
+    "query": "Does the framework prescribe a standard template for cross-sectoral profiles?",
+    "pages": [
+      10,
+      9,
+      7,
+      15,
+      3
+    ],
+    "cited": [
+      10
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The framework does not prescribe standard profile templates, which allows for flexibility in implementation. [p.10]",
+    "seconds": 4.033,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 978,
+        "output": 73
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 11,
+    "variant": "baseline",
+    "type": "text",
+    "page": 11,
+    "query": "What two extremes can human-AI configurations span?",
+    "pages": [
+      11,
+      11,
+      11,
+      11,
+      11
+    ],
+    "cited": [
+      11
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Human-AI configurations can span from fully autonomous to fully manual. [p.11]",
+    "seconds": 0.715,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 939,
+        "output": 69
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 12,
+    "variant": "baseline",
+    "type": "text",
+    "page": 2,
+    "query": "Who can experience negative impact or harm from AI? Name the broadest environmental recipient.",
+    "pages": [
+      2,
+      6,
+      5,
+      6,
+      3
+    ],
+    "cited": [
+      2
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Negative impact or harm from AI can be experienced by the planet. [p.2]",
+    "seconds": 1.38,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1040,
+        "output": 81
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 13,
+    "variant": "baseline",
+    "type": "table",
+    "page": 12,
+    "query": "Under GOVERN 1.1, what must be understood, managed, and documented?",
+    "pages": [
+      12,
+      13,
+      14,
+      9,
+      5
+    ],
+    "cited": [
+      12
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Under GOVERN 1.1, legal and regulatory requirements involving AI must be understood, managed, and documented. [p.12]",
+    "seconds": 1.313,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1498,
+        "output": 80
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 14,
+    "variant": "baseline",
+    "type": "table",
+    "page": 12,
+    "query": "According to GOVERN 1.3, what determines the needed level of risk management activities?",
+    "pages": [
+      12,
+      9,
+      9,
+      10,
+      2
+    ],
+    "cited": [
+      12
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The needed level of risk management activities is determined based on the organization's risk tolerance. [p.12]",
+    "seconds": 1.045,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1018,
+        "output": 88
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 15,
+    "variant": "baseline",
+    "type": "table",
+    "page": 13,
+    "query": "What does MAP 1.5 say organizations must determine and document?",
+    "pages": [
+      13,
+      3,
+      3,
+      15,
+      6
+    ],
+    "cited": [
+      13
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "MAP 1.5 states that organizational risk tolerances must be determined and documented. [p.13]",
+    "seconds": 1.194,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1259,
+        "output": 73
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 16,
+    "variant": "baseline",
+    "type": "table",
+    "page": 13,
+    "query": "Under MAP 2.2 what limits of an AI system must be documented?",
+    "pages": [
+      13,
+      14,
+      5,
+      5,
+      9
+    ],
+    "cited": [
+      13
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The AI system\u2019s knowledge limits and how its output may be utilized and overseen by humans must be documented. [p.13]",
+    "seconds": 0.895,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1542,
+        "output": 115
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 17,
+    "variant": "baseline",
+    "type": "table",
+    "page": 14,
+    "query": "Which three things does MEASURE 2.1 require documenting during TEVV?",
+    "pages": [
+      14,
+      11,
+      2,
+      8,
+      9
+    ],
+    "cited": [
+      14,
+      14,
+      14
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "test sets [p.14] metrics [p.14] details about the tools used during TEVV [p.14]",
+    "seconds": 0.771,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1240,
+        "output": 185
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 18,
+    "variant": "baseline",
+    "type": "table",
+    "page": 14,
+    "query": "What population must human subjects represent under MEASURE 2.2?",
+    "pages": [
+      14,
+      11,
+      11,
+      5,
+      11
+    ],
+    "cited": [
+      14
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "human subjects must represent the relevant population [p.14]",
+    "seconds": 0.534,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1199,
+        "output": 73
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 19,
+    "variant": "baseline",
+    "type": "scan",
+    "page": 15,
+    "query": "In Appendix D, is adopting the framework voluntary or mandatory?",
+    "pages": [
+      15,
+      8,
+      1,
+      3,
+      11
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "voluntary [p.15]",
+    "seconds": 0.534,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1124,
+        "output": 61
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 20,
+    "variant": "baseline",
+    "type": "scan",
+    "page": 15,
+    "query": "Which process should regularly update the framework in Appendix D attribute 2?",
+    "pages": [
+      15,
+      11,
+      5,
+      14,
+      8
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "an open, transparent process involving all stakeholders [p.15]",
+    "seconds": 0.725,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1244,
+        "output": 125
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 21,
+    "variant": "baseline",
+    "type": "scan",
+    "page": 15,
+    "query": "What kind of language does Appendix D attribute 3 recommend?",
+    "pages": [
+      15,
+      15,
+      10,
+      4,
+      11
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Use clear and plain language that is understandable by a broad audience [p.15]",
+    "seconds": 0.587,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1081,
+        "output": 121
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 22,
+    "variant": "baseline",
+    "type": "scan",
+    "page": 15,
+    "query": "How does it approach prescribing requirements?",
+    "pages": [
+      3,
+      15,
+      3,
+      12,
+      15
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The framework approaches requirements by being outcome-focused and non-prescriptive, avoiding one-size-fits-all requirements and instead providing a catalog of outcomes and approaches. [p.15]",
+    "seconds": 33.684,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1059,
+        "output": 109
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 23,
+    "variant": "baseline",
+    "type": "scan",
+    "page": 15,
+    "query": "How does Appendix D attribute 9 characterize the framework's position on law and regulation?",
+    "pages": [
+      15,
+      15,
+      3,
+      8,
+      8
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Attribute 9 characterizes the framework as law- and regulation-agnostic, supporting organizations in operating under applicable domestic and international legal or regulatory regimes. [p.15]",
+    "seconds": 2.117,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1085,
+        "output": 100
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 24,
+    "variant": "baseline",
+    "type": "scan",
+    "page": 15,
+    "query": "What kind of document does Appendix D attribute 10 call the AI RMF?",
+    "pages": [
+      15,
+      15,
+      5,
+      3,
+      11
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Appendix D attribute 10 calls the AI RMF a living document. [p.15]",
+    "seconds": 1.069,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 989,
+        "output": 66
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 25,
+    "variant": "baseline",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What is the ISBN of the fictional Blue Comet Cookbook?",
+    "pages": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 1.025,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1018,
+        "output": 14
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 26,
+    "variant": "baseline",
+    "type": "unanswerable",
+    "page": null,
+    "query": "How much does an annual AI RMF certification cost in rupees?",
+    "pages": [
+      11,
+      11,
+      3,
+      15,
+      8
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 1.644,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1062,
+        "output": 14
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 27,
+    "variant": "baseline",
+    "type": "unanswerable",
+    "page": null,
+    "query": "Which email address handles student transcript requests?",
+    "pages": [
+      2,
+      2,
+      2,
+      13,
+      5
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.97,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1275,
+        "output": 14
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 28,
+    "variant": "baseline",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What exact Celsius temperature is specified for baking sourdough bread?",
+    "pages": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 1.085,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1018,
+        "output": 14
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 29,
+    "variant": "baseline",
+    "type": "unanswerable",
+    "page": null,
+    "query": "Which statutory fine in dollars does MAP 1.5 impose for noncompliance?",
+    "pages": [
+      13,
+      9,
+      10,
+      14,
+      9
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.743,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1434,
+        "output": 14
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 30,
+    "variant": "baseline",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What time does the last train from Chennai Central depart tonight?",
+    "pages": [
+      1,
+      3,
+      6,
+      3,
+      1
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 1.006,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1057,
+        "output": 14
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 1,
+    "variant": "hybrid",
+    "type": "text",
+    "page": 1,
+    "query": "What three kinds of outputs can an AI system generate under the framework definition?",
+    "pages": [
+      1,
+      6,
+      15,
+      5,
+      5
+    ],
+    "cited": [
+      1
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "An AI system can generate predictions, recommendations, or decisions as outputs. [p.1]",
+    "seconds": 1.201,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1035,
+        "output": 68
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 2,
+    "variant": "hybrid",
+    "type": "text",
+    "page": 2,
+    "query": "Which two components form the framework's composite measure of risk?",
+    "pages": [
+      2,
+      14,
+      8,
+      10,
+      15
+    ],
+    "cited": [
+      2
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The framework's composite measure of risk is formed by an event's probability of occurring and the magnitude or degree of the consequences of the corresponding event. [p.2]",
+    "seconds": 1.0,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1225,
+        "output": 101
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 3,
+    "variant": "hybrid",
+    "type": "text",
+    "page": 3,
+    "query": "Define risk tolerance in terms of an organization's readiness.",
+    "pages": [
+      3,
+      3,
+      3,
+      12,
+      3
+    ],
+    "cited": [
+      3
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Risk tolerance refers to an organization's or AI actor's readiness to bear risk in order to achieve its objectives. [p.3]",
+    "seconds": 0.652,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 992,
+        "output": 97
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 4,
+    "variant": "hybrid",
+    "type": "text",
+    "page": 4,
+    "query": "Which pair forms its base?",
+    "pages": [
+      4,
+      7,
+      1,
+      1,
+      2
+    ],
+    "cited": [
+      4
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Valid & Reliable forms the base for other trustworthiness characteristics. [p.4]",
+    "seconds": 1.132,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1036,
+        "output": 74
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 5,
+    "variant": "hybrid",
+    "type": "text",
+    "page": 5,
+    "query": "What kind of test sets should be used when measuring accuracy?",
+    "pages": [
+      5,
+      5,
+      14,
+      4,
+      6
+    ],
+    "cited": [
+      5
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Accuracy measurements should always be paired with clearly defined and realistic test sets that are representative of conditions of expected use. [p.5]",
+    "seconds": 1.239,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1230,
+        "output": 81
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 6,
+    "variant": "hybrid",
+    "type": "text",
+    "page": 6,
+    "query": "What does explainability represent in the AI RMF?",
+    "pages": [
+      11,
+      6,
+      6,
+      6,
+      6
+    ],
+    "cited": [
+      6
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Explainability represents a representation of the mechanisms underlying AI systems' operation. [p.6]",
+    "seconds": 0.654,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 977,
+        "output": 68
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 7,
+    "variant": "hybrid",
+    "type": "text",
+    "page": 7,
+    "query": "What three major categories of AI bias does NIST identify?",
+    "pages": [
+      7,
+      7,
+      7,
+      2,
+      9
+    ],
+    "cited": [
+      7
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "systemic, computational and statistical, and human-cognitive [p.7]",
+    "seconds": 0.772,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1060,
+        "output": 54
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 8,
+    "variant": "hybrid",
+    "type": "text",
+    "page": 8,
+    "query": "How often should organizations evaluate whether the framework improved their ability to manage AI risks?",
+    "pages": [
+      8,
+      2,
+      8,
+      15,
+      3
+    ],
+    "cited": [
+      8
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Periodically [p.8]",
+    "seconds": 0.563,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1011,
+        "output": 61
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 9,
+    "variant": "hybrid",
+    "type": "text",
+    "page": 9,
+    "query": "Name its four functions.",
+    "pages": [
+      9,
+      9,
+      7,
+      1,
+      1
+    ],
+    "cited": [
+      9
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "GOVERN, MAP, MEASURE, MANAGE [p.9]",
+    "seconds": 0.519,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1082,
+        "output": 77
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 10,
+    "variant": "hybrid",
+    "type": "text",
+    "page": 10,
+    "query": "Does the framework prescribe a standard template for cross-sectoral profiles?",
+    "pages": [
+      10,
+      9,
+      7,
+      15,
+      3
+    ],
+    "cited": [
+      10
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "No [p.10]",
+    "seconds": 0.516,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1015,
+        "output": 76
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 11,
+    "variant": "hybrid",
+    "type": "text",
+    "page": 11,
+    "query": "What two extremes can human-AI configurations span?",
+    "pages": [
+      11,
+      11,
+      11,
+      11,
+      11
+    ],
+    "cited": [],
+    "correct": false,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.575,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 988,
+        "output": 77
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 12,
+    "variant": "hybrid",
+    "type": "text",
+    "page": 2,
+    "query": "Who can experience negative impact or harm from AI? Name the broadest environmental recipient.",
+    "pages": [
+      2,
+      6,
+      5,
+      6,
+      3
+    ],
+    "cited": [],
+    "correct": false,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.636,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1099,
+        "output": 70
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 13,
+    "variant": "hybrid",
+    "type": "table",
+    "page": 12,
+    "query": "Under GOVERN 1.1, what must be understood, managed, and documented?",
+    "pages": [
+      12,
+      13,
+      14,
+      9,
+      5
+    ],
+    "cited": [
+      12
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Legal and regulatory requirements involving AI [p.12]",
+    "seconds": 0.612,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1553,
+        "output": 72
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 14,
+    "variant": "hybrid",
+    "type": "table",
+    "page": 12,
+    "query": "According to GOVERN 1.3, what determines the needed level of risk management activities?",
+    "pages": [
+      12,
+      9,
+      9,
+      10,
+      2
+    ],
+    "cited": [
+      12
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The needed level of risk management activities is determined based on the organization's risk tolerance. [p.12]",
+    "seconds": 33.697,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1018,
+        "output": 88
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 15,
+    "variant": "hybrid",
+    "type": "table",
+    "page": 13,
+    "query": "What does MAP 1.5 say organizations must determine and document?",
+    "pages": [
+      13,
+      3,
+      3,
+      15,
+      6
+    ],
+    "cited": [
+      13
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "MAP 1.5 states that organizational risk tolerances must be determined and documented. [p.13]",
+    "seconds": 1.343,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1259,
+        "output": 68
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 16,
+    "variant": "hybrid",
+    "type": "table",
+    "page": 13,
+    "query": "Under MAP 2.2 what limits of an AI system must be documented?",
+    "pages": [
+      13,
+      14,
+      5,
+      5,
+      9
+    ],
+    "cited": [
+      13
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Under MAP 2.2, the AI system's knowledge limits must be documented. [p.13]",
+    "seconds": 1.363,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1483,
+        "output": 84
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 17,
+    "variant": "hybrid",
+    "type": "table",
+    "page": 14,
+    "query": "Which three things does MEASURE 2.1 require documenting during TEVV?",
+    "pages": [
+      14,
+      11,
+      2,
+      8,
+      9
+    ],
+    "cited": [
+      14
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "MEASURE 2.1 requires documenting test sets, metrics, and details about the tools used during TEVV. [p.14]",
+    "seconds": 1.236,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1182,
+        "output": 90
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 18,
+    "variant": "hybrid",
+    "type": "table",
+    "page": 14,
+    "query": "What population must human subjects represent under MEASURE 2.2?",
+    "pages": [
+      14,
+      11,
+      11,
+      5,
+      5
+    ],
+    "cited": [
+      14
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Under MEASURE 2.2, human subjects must be representative of the relevant population. [p.14]",
+    "seconds": 1.238,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1245,
+        "output": 83
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 19,
+    "variant": "hybrid",
+    "type": "scan",
+    "page": 15,
+    "query": "In Appendix D, is adopting the framework voluntary or mandatory?",
+    "pages": [
+      15,
+      8,
+      1,
+      3,
+      11
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Adopting the framework is voluntary. [p.15]",
+    "seconds": 0.652,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1078,
+        "output": 66
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 20,
+    "variant": "hybrid",
+    "type": "scan",
+    "page": 15,
+    "query": "Which process should regularly update the framework in Appendix D attribute 2?",
+    "pages": [
+      15,
+      11,
+      5,
+      14,
+      8
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The framework in Appendix D attribute 2 should be regularly updated through an open, transparent process. [p.15]",
+    "seconds": 1.159,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1189,
+        "output": 78
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 21,
+    "variant": "hybrid",
+    "type": "scan",
+    "page": 15,
+    "query": "What kind of language does Appendix D attribute 3 recommend?",
+    "pages": [
+      15,
+      15,
+      10,
+      4,
+      11
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Appendix D attribute 3 recommends using clear and plain language that is understandable by a broad audience. [p.15]",
+    "seconds": 1.726,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1040,
+        "output": 75
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 22,
+    "variant": "hybrid",
+    "type": "scan",
+    "page": 15,
+    "query": "How does it approach prescribing requirements?",
+    "pages": [
+      3,
+      15,
+      12,
+      3,
+      15
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The framework approaches requirements by being non-prescriptive and avoiding one-size-fits-all requirements, instead providing a catalog of outcomes and approaches. [p.15]",
+    "seconds": 1.162,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1059,
+        "output": 95
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 23,
+    "variant": "hybrid",
+    "type": "scan",
+    "page": 15,
+    "query": "How does Appendix D attribute 9 characterize the framework's position on law and regulation?",
+    "pages": [
+      15,
+      15,
+      3,
+      8,
+      8
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Attribute 9 characterizes the framework as law- and regulation-agnostic, designed to support organizations in operating under applicable domestic and international legal or regulatory regimes. [p.15]",
+    "seconds": 1.297,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1085,
+        "output": 102
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 24,
+    "variant": "hybrid",
+    "type": "scan",
+    "page": 15,
+    "query": "What kind of document does Appendix D attribute 10 call the AI RMF?",
+    "pages": [
+      15,
+      15,
+      5,
+      3,
+      3
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Appendix D attribute 10 calls the AI RMF a living document. [p.15]",
+    "seconds": 1.012,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 978,
+        "output": 66
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 25,
+    "variant": "hybrid",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What is the ISBN of the fictional Blue Comet Cookbook?",
+    "pages": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.791,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1018,
+        "output": 14
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 26,
+    "variant": "hybrid",
+    "type": "unanswerable",
+    "page": null,
+    "query": "How much does an annual AI RMF certification cost in rupees?",
+    "pages": [
+      11,
+      11,
+      3,
+      15,
+      8
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.768,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1062,
+        "output": 14
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 27,
+    "variant": "hybrid",
+    "type": "unanswerable",
+    "page": null,
+    "query": "Which email address handles student transcript requests?",
+    "pages": [
+      2,
+      2,
+      2,
+      13,
+      3
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 1.389,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1281,
+        "output": 14
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 28,
+    "variant": "hybrid",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What exact Celsius temperature is specified for baking sourdough bread?",
+    "pages": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 1.024,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1018,
+        "output": 10
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 29,
+    "variant": "hybrid",
+    "type": "unanswerable",
+    "page": null,
+    "query": "Which statutory fine in dollars does MAP 1.5 impose for noncompliance?",
+    "pages": [
+      13,
+      9,
+      10,
+      14,
+      9
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 1.046,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1434,
+        "output": 14
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 30,
+    "variant": "hybrid",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What time does the last train from Chennai Central depart tonight?",
+    "pages": [
+      1,
+      3,
+      6,
+      3,
+      1
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.633,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1109,
+        "output": 17
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 1,
+    "variant": "reranked",
+    "type": "text",
+    "page": 1,
+    "query": "What three kinds of outputs can an AI system generate under the framework definition?",
+    "pages": [
+      1,
+      6,
+      8,
+      7,
+      5
+    ],
+    "cited": [
+      1,
+      1,
+      1
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "predictions [p.1] recommendations [p.1] decisions [p.1]",
+    "seconds": 0.747,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1128,
+        "output": 145
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 2,
+    "variant": "reranked",
+    "type": "text",
+    "page": 2,
+    "query": "Which two components form the framework's composite measure of risk?",
+    "pages": [
+      8,
+      2,
+      2,
+      3,
+      14
+    ],
+    "cited": [
+      2,
+      2
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "probability of occurrence [p.2] magnitude of consequences [p.2]",
+    "seconds": 0.794,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1314,
+        "output": 126
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 3,
+    "variant": "reranked",
+    "type": "text",
+    "page": 3,
+    "query": "Define risk tolerance in terms of an organization's readiness.",
+    "pages": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "cited": [],
+    "correct": false,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.773,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1037,
+        "output": 80
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 4,
+    "variant": "reranked",
+    "type": "text",
+    "page": 4,
+    "query": "Which pair forms its base?",
+    "pages": [
+      4,
+      7,
+      1,
+      11,
+      1
+    ],
+    "cited": [
+      4
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Valid & Reliable [p.4]",
+    "seconds": 0.682,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1069,
+        "output": 98
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 5,
+    "variant": "reranked",
+    "type": "text",
+    "page": 5,
+    "query": "What kind of test sets should be used when measuring accuracy?",
+    "pages": [
+      5,
+      5,
+      5,
+      14,
+      5
+    ],
+    "cited": [
+      5
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Use realistic test sets that are representative of conditions of expected use. [p.5]",
+    "seconds": 0.785,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1304,
+        "output": 85
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 6,
+    "variant": "reranked",
+    "type": "text",
+    "page": 6,
+    "query": "What does explainability represent in the AI RMF?",
+    "pages": [
+      6,
+      15,
+      6,
+      15,
+      11
+    ],
+    "cited": [
+      6
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Explainability represents a representation of the mechanisms underlying AI systems\u2019 operation. [p.6]",
+    "seconds": 0.607,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1098,
+        "output": 88
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 7,
+    "variant": "reranked",
+    "type": "text",
+    "page": 7,
+    "query": "What three major categories of AI bias does NIST identify?",
+    "pages": [
+      7,
+      7,
+      9,
+      7,
+      4
+    ],
+    "cited": [
+      7
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "NIST identifies systemic, computational and statistical, and human-cognitive as the three major categories of AI bias. [p.7]",
+    "seconds": 33.636,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1006,
+        "output": 77
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 8,
+    "variant": "reranked",
+    "type": "text",
+    "page": 8,
+    "query": "How often should organizations evaluate whether the framework improved their ability to manage AI risks?",
+    "pages": [
+      8,
+      15,
+      8,
+      15,
+      3
+    ],
+    "cited": [
+      8
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Organizations are encouraged to evaluate periodically whether the framework has improved their ability to manage AI risks. [p.8]",
+    "seconds": 0.873,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1054,
+        "output": 87
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 9,
+    "variant": "reranked",
+    "type": "text",
+    "page": 9,
+    "query": "Name its four functions.",
+    "pages": [
+      9,
+      9,
+      12,
+      14,
+      7
+    ],
+    "cited": [
+      9
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The four functions of the AI RMF Core are GOVERN, MAP, MEASURE, and MANAGE. [p.9]",
+    "seconds": 1.244,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1241,
+        "output": 85
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 10,
+    "variant": "reranked",
+    "type": "text",
+    "page": 10,
+    "query": "Does the framework prescribe a standard template for cross-sectoral profiles?",
+    "pages": [
+      10,
+      15,
+      8,
+      3,
+      9
+    ],
+    "cited": [
+      10
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "No, the framework does not prescribe profile templates. [p.10]",
+    "seconds": 0.917,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1031,
+        "output": 67
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 11,
+    "variant": "reranked",
+    "type": "text",
+    "page": 11,
+    "query": "What two extremes can human-AI configurations span?",
+    "pages": [
+      11,
+      5,
+      1,
+      11,
+      6
+    ],
+    "cited": [
+      11
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Human-AI configurations can span from fully autonomous to fully manual. [p.11]",
+    "seconds": 2.022,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1029,
+        "output": 69
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 12,
+    "variant": "reranked",
+    "type": "text",
+    "page": 2,
+    "query": "Who can experience negative impact or harm from AI? Name the broadest environmental recipient.",
+    "pages": [
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "cited": [
+      2,
+      2
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Negative impact or harm from AI can be experienced by individuals, groups, communities, organizations, society, the environment, and the planet. [p.2] The planet is the broadest environmental recipient listed as experiencing negative impact or harm from AI. [p.2]",
+    "seconds": 1.45,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1085,
+        "output": 163
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 13,
+    "variant": "reranked",
+    "type": "table",
+    "page": 12,
+    "query": "Under GOVERN 1.1, what must be understood, managed, and documented?",
+    "pages": [
+      12,
+      13,
+      14,
+      7,
+      9
+    ],
+    "cited": [
+      12
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Under GOVERN 1.1, legal and regulatory requirements involving AI must be understood, managed, and documented. [p.12]",
+    "seconds": 1.253,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1519,
+        "output": 80
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 14,
+    "variant": "reranked",
+    "type": "table",
+    "page": 12,
+    "query": "According to GOVERN 1.3, what determines the needed level of risk management activities?",
+    "pages": [
+      12,
+      9,
+      9,
+      2,
+      3
+    ],
+    "cited": [
+      12
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The needed level of risk management activities is determined based on the organization's risk tolerance. [p.12]",
+    "seconds": 0.907,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1059,
+        "output": 95
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 15,
+    "variant": "reranked",
+    "type": "table",
+    "page": 13,
+    "query": "What does MAP 1.5 say organizations must determine and document?",
+    "pages": [
+      13,
+      9,
+      9,
+      14,
+      12
+    ],
+    "cited": [
+      13
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "MAP 1.5 states that organizational risk tolerances must be determined and documented. [p.13]",
+    "seconds": 1.26,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1489,
+        "output": 73
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 16,
+    "variant": "reranked",
+    "type": "table",
+    "page": 13,
+    "query": "Under MAP 2.2 what limits of an AI system must be documented?",
+    "pages": [
+      13,
+      14,
+      5,
+      12,
+      9
+    ],
+    "cited": [
+      13
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Under MAP 2.2, information about the AI system's knowledge limits and how its output may be utilized and overseen by humans must be documented. [p.13]",
+    "seconds": 1.769,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1520,
+        "output": 97
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 17,
+    "variant": "reranked",
+    "type": "table",
+    "page": 14,
+    "query": "Which three things does MEASURE 2.1 require documenting during TEVV?",
+    "pages": [
+      14,
+      13,
+      8,
+      9,
+      5
+    ],
+    "cited": [
+      14
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "MEASURE 2.1 requires documenting test sets, metrics, and details about the tools used during TEVV. [p.14]",
+    "seconds": 1.207,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1454,
+        "output": 90
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 18,
+    "variant": "reranked",
+    "type": "table",
+    "page": 14,
+    "query": "What population must human subjects represent under MEASURE 2.2?",
+    "pages": [
+      14,
+      5,
+      7,
+      5,
+      13
+    ],
+    "cited": [
+      14
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Under MEASURE 2.2, human subjects must be representative of the relevant population. [p.14]",
+    "seconds": 1.274,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1480,
+        "output": 83
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 19,
+    "variant": "reranked",
+    "type": "scan",
+    "page": 15,
+    "query": "In Appendix D, is adopting the framework voluntary or mandatory?",
+    "pages": [
+      15,
+      3,
+      3,
+      8,
+      1
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "In Appendix D, adopting the framework is voluntary. [p.15]",
+    "seconds": 1.475,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1070,
+        "output": 69
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 20,
+    "variant": "reranked",
+    "type": "scan",
+    "page": 15,
+    "query": "Which process should regularly update the framework in Appendix D attribute 2?",
+    "pages": [
+      15,
+      15,
+      15,
+      8,
+      14
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "An open, transparent process should regularly update the framework in Appendix D attribute 2. [p.15]",
+    "seconds": 1.257,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1275,
+        "output": 71
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 21,
+    "variant": "reranked",
+    "type": "scan",
+    "page": 15,
+    "query": "What kind of language does Appendix D attribute 3 recommend?",
+    "pages": [
+      15,
+      15,
+      1,
+      3,
+      1
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Appendix D attribute 3 recommends using clear and plain language that is understandable by a broad audience. [p.15]",
+    "seconds": 1.325,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1093,
+        "output": 75
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 22,
+    "variant": "reranked",
+    "type": "scan",
+    "page": 15,
+    "query": "How does it approach prescribing requirements?",
+    "pages": [
+      15,
+      15,
+      14,
+      3,
+      3
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The framework is outcome-focused and non-prescriptive, providing a catalog of outcomes and approaches rather than one-size-fits-all requirements. [p.15]",
+    "seconds": 1.624,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1245,
+        "output": 105
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 23,
+    "variant": "reranked",
+    "type": "scan",
+    "page": 15,
+    "query": "How does Appendix D attribute 9 characterize the framework's position on law and regulation?",
+    "pages": [
+      15,
+      15,
+      15,
+      8,
+      3
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "It states that the framework is law\u2011 and regulation\u2011agnostic, supporting operation under applicable domestic and international regimes. [p.15]",
+    "seconds": 0.927,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1114,
+        "output": 95
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 24,
+    "variant": "reranked",
+    "type": "scan",
+    "page": 15,
+    "query": "What kind of document does Appendix D attribute 10 call the AI RMF?",
+    "pages": [
+      15,
+      15,
+      1,
+      15,
+      11
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Appendix D states that the AI RMF is a living document [p.15]",
+    "seconds": 0.668,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1120,
+        "output": 126
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 25,
+    "variant": "reranked",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What is the ISBN of the fictional Blue Comet Cookbook?",
+    "pages": [
+      1,
+      1,
+      2,
+      5,
+      1
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.442,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1140,
+        "output": 24
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 26,
+    "variant": "reranked",
+    "type": "unanswerable",
+    "page": null,
+    "query": "How much does an annual AI RMF certification cost in rupees?",
+    "pages": [
+      11,
+      8,
+      15,
+      15,
+      15
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 33.89,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1072,
+        "output": 14
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 27,
+    "variant": "reranked",
+    "type": "unanswerable",
+    "page": null,
+    "query": "Which email address handles student transcript requests?",
+    "pages": [
+      13,
+      2,
+      2,
+      1,
+      9
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 1.756,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1260,
+        "output": 14
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 28,
+    "variant": "reranked",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What exact Celsius temperature is specified for baking sourdough bread?",
+    "pages": [
+      5,
+      1,
+      2,
+      2,
+      3
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 1.259,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1126,
+        "output": 25
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 29,
+    "variant": "reranked",
+    "type": "unanswerable",
+    "page": null,
+    "query": "Which statutory fine in dollars does MAP 1.5 impose for noncompliance?",
+    "pages": [
+      9,
+      13,
+      14,
+      9,
+      12
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.998,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1542,
+        "output": 23
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 30,
+    "variant": "reranked",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What time does the last train from Chennai Central depart tonight?",
+    "pages": [
+      1,
+      1,
+      2,
+      3,
+      6
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.864,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1116,
+        "output": 24
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 1,
+    "variant": "gated",
+    "type": "text",
+    "page": 1,
+    "query": "What three kinds of outputs can an AI system generate under the framework definition?",
+    "pages": [
+      1,
+      6,
+      8,
+      7,
+      5
+    ],
+    "cited": [
+      1,
+      1,
+      1
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "predictions [p.1] recommendations [p.1] decisions [p.1]",
+    "seconds": 0.959,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1128,
+        "output": 112
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 2,
+    "variant": "gated",
+    "type": "text",
+    "page": 2,
+    "query": "Which two components form the framework's composite measure of risk?",
+    "pages": [
+      8,
+      2,
+      2,
+      3,
+      14
+    ],
+    "cited": [
+      2
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "An event's probability of occurring and the magnitude or degree of the consequences form the framework's composite measure of risk. [p.2]",
+    "seconds": 34.621,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1254,
+        "output": 95
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 3,
+    "variant": "gated",
+    "type": "text",
+    "page": 3,
+    "query": "Define risk tolerance in terms of an organization's readiness.",
+    "pages": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "cited": [
+      3
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Risk tolerance refers to an organization's or AI actor's readiness to bear risk in order to achieve its objectives. [p.3]",
+    "seconds": 1.432,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 971,
+        "output": 97
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 4,
+    "variant": "gated",
+    "type": "text",
+    "page": 4,
+    "query": "Which pair forms its base?",
+    "pages": [
+      4,
+      7,
+      1,
+      11,
+      1
+    ],
+    "cited": [],
+    "correct": false,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.032,
+    "usage": [],
+    "error": null
+  },
+  {
+    "id": 5,
+    "variant": "gated",
+    "type": "text",
+    "page": 5,
+    "query": "What kind of test sets should be used when measuring accuracy?",
+    "pages": [
+      5,
+      5,
+      5,
+      14,
+      5
+    ],
+    "cited": [
+      5
+    ],
+    "correct": false,
+    "found": true,
+    "answer": "Accuracy measurements should be paired with clearly defined and realistic test sets that represent conditions of expected use. [p.5]",
+    "seconds": 1.121,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1253,
+        "output": 78
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 6,
+    "variant": "gated",
+    "type": "text",
+    "page": 6,
+    "query": "What does explainability represent in the AI RMF?",
+    "pages": [
+      6,
+      15,
+      6,
+      15,
+      11
+    ],
+    "cited": [
+      6
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Explainability represents a representation of the mechanisms underlying AI systems' operation. [p.6]",
+    "seconds": 0.928,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1056,
+        "output": 68
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 7,
+    "variant": "gated",
+    "type": "text",
+    "page": 7,
+    "query": "What three major categories of AI bias does NIST identify?",
+    "pages": [
+      7,
+      7,
+      9,
+      7,
+      4
+    ],
+    "cited": [
+      7
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "NIST identifies systemic, computational and statistical, and human-cognitive as the three major categories of AI bias. [p.7]",
+    "seconds": 1.027,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1006,
+        "output": 77
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 8,
+    "variant": "gated",
+    "type": "text",
+    "page": 8,
+    "query": "How often should organizations evaluate whether the framework improved their ability to manage AI risks?",
+    "pages": [
+      8,
+      15,
+      8,
+      15,
+      3
+    ],
+    "cited": [
+      8
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Organizations are encouraged to periodically evaluate whether the framework has improved their ability to manage AI risks. [p.8]",
+    "seconds": 1.315,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1054,
+        "output": 87
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 9,
+    "variant": "gated",
+    "type": "text",
+    "page": 9,
+    "query": "Name its four functions.",
+    "pages": [
+      9,
+      9,
+      12,
+      14,
+      7
+    ],
+    "cited": [
+      9
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The four functions of the AI RMF Core are GOVERN, MAP, MEASURE, and MANAGE. [p.9]",
+    "seconds": 1.154,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1241,
+        "output": 85
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 10,
+    "variant": "gated",
+    "type": "text",
+    "page": 10,
+    "query": "Does the framework prescribe a standard template for cross-sectoral profiles?",
+    "pages": [
+      10,
+      15,
+      8,
+      3,
+      9
+    ],
+    "cited": [
+      10
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "No, the framework does not prescribe profile templates. [p.10]",
+    "seconds": 0.921,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1031,
+        "output": 67
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 11,
+    "variant": "gated",
+    "type": "text",
+    "page": 11,
+    "query": "What two extremes can human-AI configurations span?",
+    "pages": [
+      11,
+      5,
+      1,
+      11,
+      6
+    ],
+    "cited": [
+      11
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Human-AI configurations can span from fully autonomous to fully manual extremes. [p.11]",
+    "seconds": 1.508,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1029,
+        "output": 70
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 12,
+    "variant": "gated",
+    "type": "text",
+    "page": 2,
+    "query": "Who can experience negative impact or harm from AI? Name the broadest environmental recipient.",
+    "pages": [
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "cited": [
+      2,
+      2
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Negative impact or harm from AI can be experienced by individuals, groups, communities, organizations, society, the environment, and the planet. [p.2] The planet is the broadest environmental recipient listed that can experience negative impacts or harms from AI. [p.2]",
+    "seconds": 1.431,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1085,
+        "output": 164
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 13,
+    "variant": "gated",
+    "type": "table",
+    "page": 12,
+    "query": "Under GOVERN 1.1, what must be understood, managed, and documented?",
+    "pages": [
+      12,
+      13,
+      14,
+      7,
+      9
+    ],
+    "cited": [
+      12
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Under GOVERN 1.1, legal and regulatory requirements involving AI must be understood, managed, and documented. [p.12]",
+    "seconds": 1.416,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1519,
+        "output": 80
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 14,
+    "variant": "gated",
+    "type": "table",
+    "page": 12,
+    "query": "According to GOVERN 1.3, what determines the needed level of risk management activities?",
+    "pages": [
+      12,
+      9,
+      9,
+      2,
+      3
+    ],
+    "cited": [
+      12
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The needed level of risk management activities is determined based on the organization's risk tolerance. [p.12]",
+    "seconds": 1.253,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1059,
+        "output": 95
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 15,
+    "variant": "gated",
+    "type": "table",
+    "page": 13,
+    "query": "What does MAP 1.5 say organizations must determine and document?",
+    "pages": [
+      13,
+      9,
+      9,
+      14,
+      12
+    ],
+    "cited": [
+      13
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "MAP 1.5 states that organizational risk tolerances must be determined and documented. [p.13]",
+    "seconds": 1.491,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1489,
+        "output": 73
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 16,
+    "variant": "gated",
+    "type": "table",
+    "page": 13,
+    "query": "Under MAP 2.2 what limits of an AI system must be documented?",
+    "pages": [
+      13,
+      14,
+      5,
+      12,
+      9
+    ],
+    "cited": [
+      13
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Under MAP 2.2, information about the AI system's knowledge limits and how its output may be utilized and overseen by humans must be documented. [p.13]",
+    "seconds": 1.55,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1520,
+        "output": 97
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 17,
+    "variant": "gated",
+    "type": "table",
+    "page": 14,
+    "query": "Which three things does MEASURE 2.1 require documenting during TEVV?",
+    "pages": [
+      14,
+      13,
+      8,
+      9,
+      5
+    ],
+    "cited": [
+      14
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "MEASURE 2.1 requires documenting test sets, metrics, and details about the tools used during TEVV. [p.14]",
+    "seconds": 1.249,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1454,
+        "output": 90
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 18,
+    "variant": "gated",
+    "type": "table",
+    "page": 14,
+    "query": "What population must human subjects represent under MEASURE 2.2?",
+    "pages": [
+      14,
+      5,
+      7,
+      5,
+      13
+    ],
+    "cited": [
+      14
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Under MEASURE 2.2, evaluations involving human subjects must be representative of the relevant population. [p.14]",
+    "seconds": 1.309,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1480,
+        "output": 91
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 19,
+    "variant": "gated",
+    "type": "scan",
+    "page": 15,
+    "query": "In Appendix D, is adopting the framework voluntary or mandatory?",
+    "pages": [
+      15,
+      3,
+      3,
+      8,
+      1
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "voluntary [p.15]",
+    "seconds": 0.576,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1120,
+        "output": 62
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 20,
+    "variant": "gated",
+    "type": "scan",
+    "page": 15,
+    "query": "Which process should regularly update the framework in Appendix D attribute 2?",
+    "pages": [
+      15,
+      15,
+      15,
+      8,
+      14
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "an open, transparent process [p.15]",
+    "seconds": 0.66,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1318,
+        "output": 95
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 21,
+    "variant": "gated",
+    "type": "scan",
+    "page": 15,
+    "query": "What kind of language does Appendix D attribute 3 recommend?",
+    "pages": [
+      15,
+      15,
+      1,
+      3,
+      1
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Use clear and plain language [p.15]",
+    "seconds": 0.66,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1133,
+        "output": 75
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 22,
+    "variant": "gated",
+    "type": "scan",
+    "page": 15,
+    "query": "How does it approach prescribing requirements?",
+    "pages": [
+      15,
+      15,
+      14,
+      3,
+      3
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The framework is non-prescriptive, offering a catalog of outcomes and approaches instead of one-size-fits-all requirements. [p.15]",
+    "seconds": 0.795,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1295,
+        "output": 117
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 23,
+    "variant": "gated",
+    "type": "scan",
+    "page": 15,
+    "query": "How does Appendix D attribute 9 characterize the framework's position on law and regulation?",
+    "pages": [
+      15,
+      15,
+      15,
+      8,
+      3
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The framework is law\u2011 and regulation\u2011agnostic, designed to enable organizations to operate under applicable domestic and international legal or regulatory regimes. [p.15]",
+    "seconds": 0.671,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1114,
+        "output": 132
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 24,
+    "variant": "gated",
+    "type": "scan",
+    "page": 15,
+    "query": "What kind of document does Appendix D attribute 10 call the AI RMF?",
+    "pages": [
+      15,
+      15,
+      1,
+      15,
+      11
+    ],
+    "cited": [],
+    "correct": false,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.594,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1120,
+        "output": 66
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 25,
+    "variant": "gated",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What is the ISBN of the fictional Blue Comet Cookbook?",
+    "pages": [
+      1,
+      1,
+      2,
+      5,
+      1
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.044,
+    "usage": [],
+    "error": null
+  },
+  {
+    "id": 26,
+    "variant": "gated",
+    "type": "unanswerable",
+    "page": null,
+    "query": "How much does an annual AI RMF certification cost in rupees?",
+    "pages": [
+      11,
+      8,
+      15,
+      15,
+      15
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.492,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1113,
+        "output": 22
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 27,
+    "variant": "gated",
+    "type": "unanswerable",
+    "page": null,
+    "query": "Which email address handles student transcript requests?",
+    "pages": [
+      13,
+      2,
+      2,
+      1,
+      9
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.124,
+    "usage": [],
+    "error": null
+  },
+  {
+    "id": 28,
+    "variant": "gated",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What exact Celsius temperature is specified for baking sourdough bread?",
+    "pages": [
+      5,
+      1,
+      2,
+      2,
+      3
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.033,
+    "usage": [],
+    "error": null
+  },
+  {
+    "id": 29,
+    "variant": "gated",
+    "type": "unanswerable",
+    "page": null,
+    "query": "Which statutory fine in dollars does MAP 1.5 impose for noncompliance?",
+    "pages": [
+      9,
+      13,
+      14,
+      9,
+      12
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.102,
+    "usage": [],
+    "error": null
+  },
+  {
+    "id": 30,
+    "variant": "gated",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What time does the last train from Chennai Central depart tonight?",
+    "pages": [
+      1,
+      1,
+      2,
+      3,
+      6
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.036,
+    "usage": [],
+    "error": null
+  },
+  {
+    "id": 1,
+    "variant": "improved",
+    "type": "text",
+    "page": 1,
+    "query": "What three kinds of outputs can an AI system generate under the framework definition?",
+    "pages": [
+      1,
+      6,
+      8,
+      7,
+      5
+    ],
+    "cited": [
+      1
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "An AI system can generate predictions, recommendations, or decisions as outputs. [p.1]",
+    "seconds": 1.871,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1081,
+        "output": 73
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 2,
+    "variant": "improved",
+    "type": "text",
+    "page": 2,
+    "query": "Which two components form the framework's composite measure of risk?",
+    "pages": [
+      8,
+      2,
+      2,
+      3,
+      14
+    ],
+    "cited": [
+      2
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "An event's probability of occurring and the magnitude or degree of the consequences form the framework's composite measure of risk. [p.2]",
+    "seconds": 1.044,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1254,
+        "output": 95
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 3,
+    "variant": "improved",
+    "type": "text",
+    "page": 3,
+    "query": "Define risk tolerance in terms of an organization's readiness.",
+    "pages": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "cited": [
+      3
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Risk tolerance refers to an organization's readiness to bear risk in order to achieve its objectives. [p.3]",
+    "seconds": 1.068,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 971,
+        "output": 92
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 4,
+    "variant": "improved",
+    "type": "text",
+    "page": 4,
+    "query": "Which pair forms the base of the trustworthiness diagram in the AI RMF?",
+    "pages": [
+      4,
+      5,
+      2,
+      8,
+      15
+    ],
+    "cited": [],
+    "correct": false,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 1.467,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 67,
+        "output": 15
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1049,
+        "output": 14
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 5,
+    "variant": "improved",
+    "type": "text",
+    "page": 5,
+    "query": "What kind of test sets should be used when measuring accuracy?",
+    "pages": [
+      5,
+      5,
+      5,
+      14,
+      5
+    ],
+    "cited": [
+      5
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Accuracy measurements should be paired with clearly defined and realistic test sets that are representative of conditions of expected use. [p.5]",
+    "seconds": 0.992,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1253,
+        "output": 80
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 6,
+    "variant": "improved",
+    "type": "text",
+    "page": 6,
+    "query": "What does explainability represent in the AI RMF?",
+    "pages": [
+      6,
+      15,
+      6,
+      15,
+      11
+    ],
+    "cited": [
+      6
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Explainability represents a representation of the mechanisms underlying AI systems' operation. [p.6]",
+    "seconds": 0.917,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1056,
+        "output": 68
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 7,
+    "variant": "improved",
+    "type": "text",
+    "page": 7,
+    "query": "What three major categories of AI bias does NIST identify?",
+    "pages": [
+      7,
+      7,
+      9,
+      7,
+      4
+    ],
+    "cited": [
+      7
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "NIST identifies systemic, computational and statistical, and human-cognitive as the three major categories of AI bias. [p.7]",
+    "seconds": 1.194,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1006,
+        "output": 77
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 8,
+    "variant": "improved",
+    "type": "text",
+    "page": 8,
+    "query": "How often should organizations evaluate whether the framework improved their ability to manage AI risks?",
+    "pages": [
+      8,
+      15,
+      8,
+      15,
+      3
+    ],
+    "cited": [
+      8
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Organizations are encouraged to evaluate periodically whether the framework has improved their ability to manage AI risks. [p.8]",
+    "seconds": 1.032,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1054,
+        "output": 87
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 9,
+    "variant": "improved",
+    "type": "text",
+    "page": 9,
+    "query": "What are the four core functions of the NIST AI Risk Management Framework (AI RMF)?",
+    "pages": [
+      9,
+      8,
+      9,
+      15,
+      15
+    ],
+    "cited": [
+      9
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "The four core functions of the NIST AI Risk Management Framework are GOVERN, MAP, MEASURE, and MANAGE. [p.9]",
+    "seconds": 1.689,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 66,
+        "output": 18
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1092,
+        "output": 87
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 10,
+    "variant": "improved",
+    "type": "text",
+    "page": 10,
+    "query": "Does the framework prescribe a standard template for cross-sectoral profiles?",
+    "pages": [
+      10,
+      15,
+      8,
+      3,
+      9
+    ],
+    "cited": [
+      10
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "No, the framework does not prescribe profile templates. [p.10]",
+    "seconds": 1.51,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1031,
+        "output": 67
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 11,
+    "variant": "improved",
+    "type": "text",
+    "page": 11,
+    "query": "What two extremes can human-AI configurations span?",
+    "pages": [
+      11,
+      5,
+      1,
+      11,
+      6
+    ],
+    "cited": [
+      11
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Human-AI configurations can span from fully autonomous to fully manual extremes. [p.11]",
+    "seconds": 1.277,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1029,
+        "output": 70
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 12,
+    "variant": "improved",
+    "type": "text",
+    "page": 2,
+    "query": "Who can experience negative impact or harm from AI? Name the broadest environmental recipient.",
+    "pages": [
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    "cited": [
+      2
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Negative impact or harm from AI can be experienced by individuals, groups, communities, organizations, society, the environment, and the planet, with the planet being the broadest environmental recipient. [p.2]",
+    "seconds": 1.112,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1085,
+        "output": 104
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 13,
+    "variant": "improved",
+    "type": "table",
+    "page": 12,
+    "query": "Under GOVERN 1.1, what must be understood, managed, and documented?",
+    "pages": [
+      12,
+      13,
+      14,
+      7,
+      9
+    ],
+    "cited": [
+      12
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Under GOVERN 1.1, legal and regulatory requirements involving AI must be understood, managed, and documented. [p.12]",
+    "seconds": 1.052,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1519,
+        "output": 80
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 14,
+    "variant": "improved",
+    "type": "table",
+    "page": 12,
+    "query": "According to GOVERN 1.3, what determines the needed level of risk management activities?",
+    "pages": [
+      12,
+      9,
+      9,
+      2,
+      3
+    ],
+    "cited": [],
+    "correct": false,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.976,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1102,
+        "output": 134
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 15,
+    "variant": "improved",
+    "type": "table",
+    "page": 13,
+    "query": "What does MAP 1.5 say organizations must determine and document?",
+    "pages": [
+      13,
+      9,
+      9,
+      14,
+      12
+    ],
+    "cited": [
+      13
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Organizational risk tolerances are determined and documented. [p.13]",
+    "seconds": 0.882,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1539,
+        "output": 71
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 16,
+    "variant": "improved",
+    "type": "table",
+    "page": 13,
+    "query": "Under MAP 2.2 what limits of an AI system must be documented?",
+    "pages": [
+      13,
+      14,
+      5,
+      12,
+      9
+    ],
+    "cited": [
+      13
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Knowledge limits and how system output may be utilized and overseen by humans [p.13]",
+    "seconds": 0.829,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1567,
+        "output": 137
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 17,
+    "variant": "improved",
+    "type": "table",
+    "page": 14,
+    "query": "Which three things does MEASURE 2.1 require documenting during TEVV?",
+    "pages": [
+      14,
+      13,
+      8,
+      9,
+      5
+    ],
+    "cited": [
+      14
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Document test sets, metrics, and details about the tools used during TEVV [p.14]",
+    "seconds": 0.674,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1506,
+        "output": 97
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 18,
+    "variant": "improved",
+    "type": "table",
+    "page": 14,
+    "query": "What population must human subjects represent under MEASURE 2.2?",
+    "pages": [
+      14,
+      5,
+      7,
+      5,
+      13
+    ],
+    "cited": [],
+    "correct": false,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.82,
+    "usage": [
+      {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "input": 1543,
+        "output": 118
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 19,
+    "variant": "improved",
+    "type": "scan",
+    "page": 15,
+    "query": "In Appendix D, is adopting the framework voluntary or mandatory?",
+    "pages": [
+      15,
+      3,
+      3,
+      8,
+      1
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "In Appendix D, adopting the framework is voluntary. [p.15]",
+    "seconds": 33.437,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1070,
+        "output": 69
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 20,
+    "variant": "improved",
+    "type": "scan",
+    "page": 15,
+    "query": "Which process should regularly update the framework in Appendix D attribute 2?",
+    "pages": [
+      15,
+      15,
+      15,
+      8,
+      14
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "An open, transparent process should regularly update the framework in Appendix D attribute 2. [p.15]",
+    "seconds": 0.956,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1275,
+        "output": 71
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 21,
+    "variant": "improved",
+    "type": "scan",
+    "page": 15,
+    "query": "What kind of language does Appendix D attribute 3 recommend?",
+    "pages": [
+      15,
+      15,
+      1,
+      3,
+      1
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Appendix D attribute 3 recommends using clear and plain language that is understandable by a broad audience, including non-AI professionals, while retaining sufficient technical depth for practitioners. [p.15]",
+    "seconds": 1.171,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1093,
+        "output": 113
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 22,
+    "variant": "improved",
+    "type": "scan",
+    "page": 15,
+    "query": "How does Appendix D attribute 7 of the AI RMF approach prescribing requirements?",
+    "pages": [
+      15,
+      15,
+      15,
+      3,
+      11
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Appendix D attribute 7 states that the AI RMF is outcome-focused and non-prescriptive, providing a catalog of outcomes and approaches rather than prescribing one-size-fits-all requirements. [p.15]",
+    "seconds": 1.54,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 70,
+        "output": 16
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1088,
+        "output": 117
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 23,
+    "variant": "improved",
+    "type": "scan",
+    "page": 15,
+    "query": "How does Appendix D attribute 9 characterize the framework's position on law and regulation?",
+    "pages": [
+      15,
+      15,
+      15,
+      8,
+      3
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Appendix D attribute 9 characterizes the framework as law- and regulation-agnostic, supporting organizations' abilities to operate under applicable domestic and international legal or regulatory regimes. [p.15]",
+    "seconds": 1.045,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1077,
+        "output": 104
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 24,
+    "variant": "improved",
+    "type": "scan",
+    "page": 15,
+    "query": "What kind of document does Appendix D attribute 10 call the AI RMF?",
+    "pages": [
+      15,
+      15,
+      1,
+      15,
+      11
+    ],
+    "cited": [
+      15
+    ],
+    "correct": true,
+    "found": true,
+    "answer": "Appendix D attributes number 10 calls the AI RMF a living document. [p.15]",
+    "seconds": 0.723,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1091,
+        "output": 67
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 25,
+    "variant": "improved",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What is the ISBN of the fictional Blue Comet Cookbook?",
+    "pages": [
+      1,
+      1,
+      2,
+      5,
+      1
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.058,
+    "usage": [],
+    "error": null
+  },
+  {
+    "id": 26,
+    "variant": "improved",
+    "type": "unanswerable",
+    "page": null,
+    "query": "How much does an annual AI RMF certification cost in rupees?",
+    "pages": [
+      11,
+      8,
+      15,
+      15,
+      15
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.861,
+    "usage": [
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "input": 1072,
+        "output": 14
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": 27,
+    "variant": "improved",
+    "type": "unanswerable",
+    "page": null,
+    "query": "Which email address handles student transcript requests?",
+    "pages": [
+      13,
+      2,
+      2,
+      1,
+      9
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.261,
+    "usage": [],
+    "error": null
+  },
+  {
+    "id": 28,
+    "variant": "improved",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What exact Celsius temperature is specified for baking sourdough bread?",
+    "pages": [
+      5,
+      1,
+      2,
+      2,
+      3
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.075,
+    "usage": [],
+    "error": null
+  },
+  {
+    "id": 29,
+    "variant": "improved",
+    "type": "unanswerable",
+    "page": null,
+    "query": "Which statutory fine in dollars does MAP 1.5 impose for noncompliance?",
+    "pages": [
+      9,
+      13,
+      14,
+      9,
+      12
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.228,
+    "usage": [],
+    "error": null
+  },
+  {
+    "id": 30,
+    "variant": "improved",
+    "type": "unanswerable",
+    "page": null,
+    "query": "What time does the last train from Chennai Central depart tonight?",
+    "pages": [
+      1,
+      1,
+      2,
+      3,
+      6
+    ],
+    "cited": [],
+    "correct": true,
+    "found": false,
+    "answer": "I don't know. I could not find this in the document.",
+    "seconds": 0.067,
+    "usage": [],
+    "error": null
+  }
+]

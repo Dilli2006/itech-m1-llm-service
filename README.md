@@ -118,3 +118,24 @@ On this laptop use `--env-file "$env:LOCALAPPDATA\ITECH-M1-Secrets\service.env"`
 
 The Blueprint configures a free Python web service and checks `/health`. Supply the three provider keys as secret environment variables during setup. [Deploy this repository on Render](https://render.com/deploy?repo=https://github.com/Dilli2006/itech-m1-llm-service).
 
+
+## Evaluation and CI evidence
+
+| Measure | Vector baseline | Full pipeline |
+|---|---:|---:|
+| Correct answers | 30/30 | 27/30 |
+| Expected page cited | 24/24 | 21/24 |
+| Correct abstentions | 6/6 | 6/6 |
+| Median latency | 1.10 s | 1.01 s |
+
+[Five runs and failure analysis](report.md) · [Raw results](eval-results.json)
+
+The live API returned all four Core functions with a page 9 quotation. The M1 extraction retest rejected 30 February 2026 with HTTP 422.
+
+[Passing run, 90%](https://github.com/Dilli2006/itech-m1-llm-service/actions/runs/49098395418)
+
+![Passing evaluation](evidence/green.png)
+
+[Deliberately broken prompt, 20%](https://github.com/Dilli2006/itech-m1-llm-service/actions/runs/49098458828) · [Restored passing run](https://github.com/Dilli2006/itech-m1-llm-service/actions/runs/49129354015)
+
+![Evaluation blocked by the score threshold](evidence/red.png)
