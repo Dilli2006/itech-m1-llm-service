@@ -8,3 +8,32 @@ __pycache__/
 dist/
 
 corpus/reranker/__MACOSX/
+
+# Local submissions and generated files
+/output/
+*.log
+*.py[cod]
+.coverage
+.vscode/
+.idea/
+
+# Private configuration and credentials
+*.env
+*.env.*
+!/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.kdbx
+*.tfstate*
+*.secrets.*
+secrets/
+credentials*.json
+service-account*.json
+service_account*.json
+.aws/
+.ssh/
+.npmrc
+.netrc

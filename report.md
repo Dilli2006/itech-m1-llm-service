@@ -22,7 +22,7 @@ The gate was fitted on the ten IDs recorded in corpus/index/gate.json. The full-
 
 The paid equivalent prices all reported usage at the standard Gemini 3.5 Flash-Lite reference tariff of $0.30 input and $2.50 output per million tokens. It is a comparison estimate, not a bill. Missing usage is excluded and counted above. [Google pricing](https://ai.google.dev/gemini-api/docs/pricing#gemini-3.5-flash-lite).
 
-Per-question outputs, providers, page IDs and token counts are in [eval-results.json](eval-results.json).
+Per-question outputs, providers, page IDs and token counts are in [eval-results.json](evidence/eval-results.json).
 
 ## What changed across the five runs
 

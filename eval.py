@@ -31,8 +31,8 @@ async def run(args):
         gold=gold[:args.n]
     variants=["improved"] if args.n<30 else ["baseline","hybrid","reranked","gated","improved"]
     results=[]
-    if args.resume and args.n==30 and Path("eval-results.json").exists():
-        results=json.loads(Path("eval-results.json").read_text(encoding="utf8"))
+    if args.resume and args.n==30 and Path("evidence/eval-results.json").exists():
+        results=json.loads(Path("evidence/eval-results.json").read_text(encoding="utf8"))
     search()
     async with make_client() as client:
         for variant in variants:
@@ -66,11 +66,11 @@ async def run(args):
                           seconds=round(elapsed,3),usage=meter,error=error)
                 results.append(item)
                 if args.n==30:
-                    Path("eval-results.json").write_text(json.dumps(results,indent=2),encoding="utf8")
+                    Path("evidence/eval-results.json").write_text(json.dumps(results,indent=2),encoding="utf8")
                 print(variant,case["id"],"correct" if correct else "miss",flush=True)
                 await asyncio.sleep(.45)
             if args.n==30:
-                Path("eval-results.json").write_text(json.dumps(results,indent=2),encoding="utf8")
+                Path("evidence/eval-results.json").write_text(json.dumps(results,indent=2),encoding="utf8")
     if args.n==30:
         write_report(results,variants)
     chosen=[r for r in results if r["variant"]=="improved"]
@@ -102,8 +102,8 @@ def write_report(rows,variants):
     lines+=["","The baseline uses vector search. Each subsequent column adds one component: BM25 with RRF, TinyBERT reranking, the calibrated gate, then follow-up rewriting. All variants validate evidence quotes and build page references server-side. A shortfall on an answerable case can reflect abstention, missing facts, or a mismatch with the declared keyword pattern.","",
             "The gate was fitted on the ten IDs recorded in corpus/index/gate.json. The full-set scores include those development questions. Three questions use history. Match patterns are disclosed in golden.json; no model judge is used.","",
             "The paid equivalent prices all reported usage at the standard Gemini 3.5 Flash-Lite reference tariff of $0.30 input and $2.50 output per million tokens. It is a comparison estimate, not a bill. Missing usage is excluded and counted above. [Google pricing](https://ai.google.dev/gemini-api/docs/pricing#gemini-3.5-flash-lite).","",
-            "Per-question outputs, providers, page IDs and token counts are in [eval-results.json](eval-results.json)."]
-    notes=Path("evaluation-notes.md")
+            "Per-question outputs, providers, page IDs and token counts are in [eval-results.json](evidence/eval-results.json)."]
+    notes=Path("evidence/evaluation-notes.md")
     if notes.exists(): lines+=["",notes.read_text(encoding="utf8")]
     Path("report.md").write_text("\n".join(lines)+"\n",encoding="utf8")
 

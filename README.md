@@ -4,6 +4,21 @@ Ask questions about the public NIST AI Risk Management Framework reading packet.
 
 [Document reader](https://dilli-itech-m1-chat.vercel.app) · [Render API explorer](https://dilli-m1-llm-service-3vib.onrender.com/docs#/default/answer_answer_post) · [Reading packet](corpus/AI-RMF-Reader.pdf) · [30 golden questions](golden.json) · [Evaluation report](report.md)
 
+## Project layout
+
+Run commands from the repository root. The API entry point is `main:app`. The submission files remain at [golden.json](golden.json) and [report.md](report.md).
+
+| Folder | Contents |
+|---|---|
+| [chat-page](chat-page/) | Vercel frontend |
+| [corpus](corpus/) | Public PDFs, index and reranker |
+| [tools](tools/) | Local ingestion, calibration and latency benchmark |
+| [tests](tests/) | M1 and M2 regression checks |
+| [evidence](evidence/) | CI screenshots, evaluation data and notes |
+| [docs](docs/) | Original [M1 plan](docs/Plan.md) |
+
+After rebuilding the index, run `python -m tools.calibrate` to fit its gate. Keep local reports in `output/pdf/`. Git ignores this folder.
+
 ## How a question becomes an answer
 
 ```mermaid
@@ -36,7 +51,7 @@ The reading packet contains 15 selected physical pages from [NIST AI 100-1](http
 | Scan, p.15 | RapidOCR | 370 words; character similarity 0.9957 | Compared with the original searchable Appendix D after line-wrap normalization. |
 | Scan, p.15 | Gemini vision | 368 words; character similarity 0.9984 | Selected transcription. All ten numbered attributes are present; formatting differs, including a Markdown heading. |
 
-`ingest.py` creates the packet and replaces the corpus index locally. Install `requirements-ingest.txt` in a separate environment. Ordinary passages use 120 words with a 30-word overlap. The small checked-in index includes the learned vocabulary and projection so document and query embeddings use the same model. The production service never parses a user-supplied PDF or downloads model weights. The public [FlashRank TinyBERT checkpoint](https://huggingface.co/prithivida/FlashRank) scores query/passage pairs on CPU.
+`python -m tools.ingest` creates the packet and replaces the corpus index locally. Install `requirements-ingest.txt` in a separate environment. Ordinary passages use 120 words with a 30-word overlap. The small checked-in index includes the learned vocabulary and projection so document and query embeddings use the same model. The production service never parses a user-supplied PDF or downloads model weights. The public [FlashRank TinyBERT checkpoint](https://huggingface.co/prithivida/FlashRank) scores query/passage pairs on CPU.
 
 ## API contract
 
@@ -68,9 +83,9 @@ A small FastAPI server streams chat answers and extracts payment details from fr
 
 ## Run locally
 
-Use Python 3.12. Copy `.env.example` to `.env` and supply the three provider keys. To choose a different model, set `GEMINI_MODEL`, `GROQ_MODEL`, or `NVIDIA_MODEL`.
+Use Python 3.12. Set the three variables listed in `.env.example` outside the working tree. Keep credentials out of synced folders. To choose a different model, set `GEMINI_MODEL`, `GROQ_MODEL`, or `NVIDIA_MODEL`.
 
-On this Windows laptop the credentials live outside OneDrive at `%LOCALAPPDATA%\ITECH-M1-Secrets\service.env`. Local startup reads that file when the repository has no `.env`. Render reads its configured service environment.
+On Windows the credentials live outside OneDrive at `%LOCALAPPDATA%\ITECH-M1-Secrets\service.env`. Local startup reads that file when the repository has no `.env`. Render reads its configured service environment.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -97,7 +112,7 @@ The single Render worker owns these counters and the pooled provider connections
 
 ## Measured latency
 
-One uncached request per provider on 6 December 2026. All three answered “In one sentence, what is an embedding?” Elapsed time includes the connection and the complete streamed response. Run `python benchmark.py` to repeat.
+One uncached request per provider on 6 December 2026. All three answered “In one sentence, what is an embedding?” Elapsed time includes the connection and the complete streamed response. Run `python -m tools.benchmark` to repeat.
 
 | Provider | Model | Time to complete answer |
 | --- | --- | ---: |
@@ -112,7 +127,7 @@ docker build -t m1-llm-service .
 docker run --rm --env-file .env -p 8000:8000 m1-llm-service
 ```
 
-On this laptop use `--env-file "$env:LOCALAPPDATA\ITECH-M1-Secrets\service.env"` in PowerShell.
+On Windows use `--env-file "$env:LOCALAPPDATA\ITECH-M1-Secrets\service.env"` in PowerShell.
 
 ## Render
 
@@ -128,7 +143,7 @@ The Blueprint configures a free Python web service and checks `/health`. Supply 
 | Correct abstentions | 6/6 | 6/6 |
 | Median latency | 1.10 s | 1.01 s |
 
-[Five runs and failure analysis](report.md) · [Raw results](eval-results.json)
+[Five runs and failure analysis](report.md) · [Raw results](evidence/eval-results.json)
 
 The live API returned all four Core functions with a page 9 quotation. The M1 extraction retest rejected 30 February 2026 with HTTP 422.
 
