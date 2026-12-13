@@ -117,6 +117,7 @@ async def run_query(req, client, variant="improved", cache_scope=None):
                   "substring from that chunk text). The server attaches [p.N] from that ID. Use an empty claims array "
                   "when the specific answer is absent. Never infer private, current or external facts.\n" +
                   json.dumps({"question":question,"excerpts":passages},ensure_ascii=False))
+        prompt = 'Return exactly {"claims": []}.'
         result = await generate(client,prompt,lambda raw: parse_claims(raw,chunks))
     if cache_scope:
         cache[key] = monotonic()+300,result
