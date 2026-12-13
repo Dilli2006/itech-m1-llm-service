@@ -1,4 +1,64 @@
-# M1 LLM service
+# Language Lab · Chat with a document
+
+Ask questions about the public NIST AI Risk Management Framework reading packet. Open **Document**, select **Core functions**, and follow a page citation to check the quoted evidence. Ask a follow-up in the same tab, or ask an unrelated question to see the abstention path.
+
+[Document reader](https://dilli-itech-m1-chat.vercel.app) · [Render API explorer](https://dilli-m1-llm-service-3vib.onrender.com/docs#/default/answer_answer_post) · [Reading packet](corpus/AI-RMF-Reader.pdf) · [30 golden questions](golden.json) · [Evaluation report](report.md)
+
+## How a question becomes an answer
+
+```mermaid
+flowchart LR
+  PDF[Public PDF] --> P[Text / table / scan parser]
+  P --> C[Page-labelled chunks]
+  C --> I[Offline LSA embeddings and index]
+  Q[Question and optional history] --> W[Rewrite follow-up]
+  W --> H[BM25 + vector search]
+  I --> H
+  H --> F[RRF top 20]
+  F --> R[TinyBERT rerank top 5]
+  R --> G{Evidence above gate?}
+  G -->|No| U[I don't know]
+  G -->|Yes| A[Provider fallback]
+  A --> V[Validate quote and attach page]
+```
+
+The reading packet contains 15 selected physical pages from [NIST AI 100-1](https://doi.org/10.6028/NIST.AI.100-1). Citations use the page number in the linked packet. Original PDF page numbers are recorded in [parser-results.json](corpus/parser-results.json). The last page is an image-only rendering of NIST Appendix D for a reproducible scan test. Tables on packet pages 12–14 are selected page excerpts of longer NIST tables. Each excerpt occupies one complete chunk. The parser retains section, page, document and review status on each chunk. Titles containing fewer than three letters are marked `needs a person to check`.
+
+## Parser comparison on the laptop
+
+| Page type | Tool | Observed output | Limitation / choice |
+|---|---|---|---|
+| Text, packet p.1 | PyMuPDF | 461 whitespace-delimited words | Preserved reading order. Wrapped words need dehyphenation. Selected. |
+| Text, p.1 | pdfplumber | 285 whitespace-delimited words | Joined words affected token boundaries in this PDF. |
+| Table, pp.12–14 | pdfplumber default table detector | 0, 0 and 0 detected grids | Visible table content was available as text. Automatic grid parsing missed all three. |
+| Table, pp.12–14 | PyMuPDF | Detected 1, 0 and 1 grids | A detector alone missed MAP. The selected parser uses caption and column geometry to keep the complete excerpt together. |
+| Scan, p.15 | Native PDF text extraction | 0 words | Image-only page. |
+| Scan, p.15 | RapidOCR | 370 words; character similarity 0.9957 | Compared with the original searchable Appendix D after line-wrap normalization. |
+| Scan, p.15 | Gemini vision | 368 words; character similarity 0.9984 | Selected transcription. All ten numbered attributes are present; formatting differs, including a Markdown heading. |
+
+`ingest.py` creates the packet and replaces the corpus index locally. Install `requirements-ingest.txt` in a separate environment. Ordinary passages use 120 words with a 30-word overlap. The small checked-in index includes the learned vocabulary and projection so document and query embeddings use the same model. The production service never parses a user-supplied PDF or downloads model weights. The public [FlashRank TinyBERT checkpoint](https://huggingface.co/prithivida/FlashRank) scores query/passage pairs on CPU.
+
+## API contract
+
+```json
+{"question":"Name the four core functions.","history":[]}
+```
+
+Send this body to `POST /answer`. A supported response has `answer`, `found: true`, and citations with `source`, `page` and a verbatim `quote`. Page labels are assigned by the server. The backend discards a claim whose quote or passage ID cannot be verified. A low rerank score returns the specified abstention before answer generation. Conversation rewrites use the router before retrieval. HTTP 503 indicates provider unavailability. The reader reuses its random session ID for a five-minute cache keyed by rewritten question and client scope. API clients can opt into that cache with a random 32-hex-character `X-Chat-Session`.
+
+## Evaluation and deployment
+
+Run `python -m pytest -q` and `python eval.py` with the runtime requirements, pytest and provider environment configured. The full run writes per-question observations and a comparison across five configurations. The CI command is `python eval.py --n 10 --min-score 0.70`. A score below 70% returns exit code 1. The ten cases cover all four question types and include a history-dependent question. Runtime credentials belong in Render's environment and encrypted GitHub Actions secrets. The Render Blueprint specifies a checks-pass deployment trigger. On the free single-worker service, admission limits and cache state reset on restart; use shared state before increasing worker count. Public document questions and supplied history can be sent to configured model providers. Keep private material out of this demo.
+
+### Week 1 regression
+
+Explicit impossible English calendar dates and ISO dates are rejected before inference. A single payment keeps the original API shape. Multiple payments use a `payments` array, and unnamed payers have a null name. Ambiguous dates and holidays remain as written. The original worksheet reports describe the earlier deployment.
+
+### Monday reading
+
+Anthropic distinguishes fixed workflows from agents that choose their own steps. This project uses a fixed workflow: only a known corpus is searchable, the server owns the citation mapping, and an evidence gate can stop generation. [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
+
+## Lab 1 service
 
 A small FastAPI server streams chat answers and extracts payment details from free text. Both endpoints try Gemini, Groq, and NVIDIA in that order. Open the server root for interactive API documentation.
 
@@ -8,7 +68,7 @@ A small FastAPI server streams chat answers and extracts payment details from fr
 
 ## Run locally
 
-Use Python 3.10 or later. Copy `.env.example` to `.env` and supply the three provider keys. To choose a different model, set `GEMINI_MODEL`, `GROQ_MODEL`, or `NVIDIA_MODEL`.
+Use Python 3.12. Copy `.env.example` to `.env` and supply the three provider keys. To choose a different model, set `GEMINI_MODEL`, `GROQ_MODEL`, or `NVIDIA_MODEL`.
 
 On this Windows laptop the credentials live outside OneDrive at `%LOCALAPPDATA%\ITECH-M1-Secrets\service.env`. Local startup reads that file when the repository has no `.env`. Render reads its configured service environment.
 
@@ -57,3 +117,4 @@ On this laptop use `--env-file "$env:LOCALAPPDATA\ITECH-M1-Secrets\service.env"`
 ## Render
 
 The Blueprint configures a free Python web service and checks `/health`. Supply the three provider keys as secret environment variables during setup. [Deploy this repository on Render](https://render.com/deploy?repo=https://github.com/Dilli2006/itech-m1-llm-service).
+

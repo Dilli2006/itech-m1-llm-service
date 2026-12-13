@@ -1,6 +1,7 @@
 import json
 import os
 from pathlib import Path
+from contextvars import ContextVar
 from time import monotonic
 
 import httpx
@@ -22,6 +23,7 @@ ENDPOINTS = {
     "nvidia": "https://integrate.api.nvidia.com/v1/chat/completions",
 }
 cooldowns = {}
+usage_log = ContextVar("usage_log", default=None)
 
 
 class ProviderError(Exception):
@@ -44,6 +46,7 @@ async def stream_model(provider, prompt, client):
     if not key:
         raise ProviderError("missing key")
     model = model_name(provider)
+    usage_entry = {"provider": provider, "model": model, "input": None, "output": None}
     if provider == "gemini":
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:streamGenerateContent?alt=sse"
         headers = {"x-goog-api-key": key}
@@ -56,6 +59,8 @@ async def stream_model(provider, prompt, client):
                    "messages": [{"role": "user", "content": prompt}]}
         if provider == "groq" and model.startswith("openai/gpt-oss"):
             payload["reasoning_effort"] = "low"
+        if provider == "groq":
+            payload["stream_options"] = {"include_usage": True}
 
     try:
         async with client.stream("POST", url, headers=headers, json=payload) as response:
@@ -69,6 +74,13 @@ async def stream_model(provider, prompt, client):
                 if data == "[DONE]":
                     break
                 event = json.loads(data)
+                usage = event.get("usageMetadata") or event.get("usage") or (event.get("x_groq") or {}).get("usage")
+                meter = usage_log.get()
+                if usage and meter is not None:
+                    usage_entry = {"provider": provider, "model": model,
+                                   "input": usage.get("promptTokenCount", usage.get("prompt_tokens", 0)),
+                                   "output": usage.get("totalTokenCount", usage.get("total_tokens", 0)) -
+                                             usage.get("promptTokenCount", usage.get("prompt_tokens", 0))}
                 if "error" in event:
                     raise ProviderError("upstream stream error")
                 if provider == "gemini":
@@ -87,6 +99,8 @@ async def stream_model(provider, prompt, client):
                         finished |= choice.get("finish_reason") == "stop"
             if not (emitted and finished):
                 raise ProviderError("incomplete response")
+            if usage_log.get() is not None:
+                usage_log.get().append(usage_entry)
     except httpx.HTTPStatusError as exc:
         if exc.response.status_code in (401, 403, 429) or exc.response.status_code >= 500:
             cooldowns[provider] = monotonic() + 30

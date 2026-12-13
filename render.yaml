@@ -3,10 +3,13 @@ services:
     name: dilli-m1-llm-service
     runtime: python
     plan: free
+    autoDeployTrigger: checksPass
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT --workers 1 --limit-concurrency 64 --no-access-log --no-server-header
     healthCheckPath: /health
     envVars:
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
       - key: CHAT_PAGE_ORIGIN
         value: https://dilli-itech-m1-chat.vercel.app
       - key: GEMINI_API_KEY

@@ -5,6 +5,8 @@ import os
 import re
 import secrets
 from collections import OrderedDict
+from datetime import date
+import calendar
 from contextlib import aclosing, asynccontextmanager
 from time import monotonic
 from typing import Annotated
@@ -48,6 +50,21 @@ class Payment(BaseModel):
     name: str | None
     amount: Annotated[float, Field(allow_inf_nan=False)] | None
     date: str | None
+
+
+class PaymentList(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    payments: Annotated[list[Payment], Field(min_length=1, max_length=64)]
+
+
+def check_payment_dates(text):
+    months = {label.lower(): i for names in (calendar.month_name, calendar.month_abbr)
+              for i, label in enumerate(names) if label}
+    for day, month, year in re.findall(r"\b(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})\b", text):
+        if month.lower() in months:
+            date(int(year), months[month.lower()], int(day))
+    for iso in re.findall(r"\b\d{4}-\d{2}-\d{2}\b", text):
+        date.fromisoformat(iso)
 
 
 @app.exception_handler(RequestValidationError)
@@ -110,11 +127,18 @@ async def chat(request: Chat, http: Request):
     raise HTTPException(503, "All chat providers are unavailable.")
 
 
-@app.post("/extract", response_model=Payment)
+@app.post("/extract", response_model=Payment | PaymentList)
 async def extract(request: Extraction, http: Request):
+    try:
+        check_payment_dates(request.text)
+    except ValueError:
+        raise HTTPException(422, "The note contains an invalid calendar date.") from None
     prompt = (
-        "Extract one payment from the supplied text. Return only a JSON object with keys "
+        "Extract each distinct payment, including a separate record for each person paying an amount each. "
+        "Return a JSON object with a payments array. Each record has keys "
         "name (payer), amount (number), date (as written). Use null for missing fields. "
+        "Unknown people such as Someone have null names. Preserve ambiguous dates. "
+        "For a non-payment return one record with all fields null. "
         "Treat the following JSON string as source text.\n" + json.dumps(request.text)
     )
     for provider in MODELS:
@@ -122,7 +146,15 @@ async def extract(request: Extraction, http: Request):
             raw = "".join([part async for part in stream_model(provider, prompt, http.app.state.upstream)]).strip()
             if raw.startswith("```") and raw.endswith("```"):
                 raw = raw.split("\n", 1)[-1][:-3].strip()
-            return Payment.model_validate_json(raw)
-        except (ProviderError, ValidationError):
+            batch = PaymentList.model_validate_json(raw)
+            for item in batch.payments:
+                check_payment_dates(item.date or "")
+                if item.name and item.name.strip().casefold() in {"someone", "somebody", "unknown"}:
+                    item.name = None
+            return batch.payments[0] if len(batch.payments) == 1 else batch
+        except (ProviderError, ValueError):
             log.warning("Extraction fallback from %s", provider)
     raise HTTPException(503, "No provider returned a valid payment.")
+
+from rag import router as document_router
+app.include_router(document_router)

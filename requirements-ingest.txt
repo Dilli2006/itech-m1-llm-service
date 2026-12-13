@@ -1,0 +1,4 @@
+-r requirements.txt
+pymupdf==2.2
+pdfplumber==0.11.11
+rapidocr-onnxruntime==1.4.4

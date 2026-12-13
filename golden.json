@@ -1,0 +1,293 @@
+[
+  {
+    "id": 1,
+    "type": "text",
+    "question": "What three kinds of outputs can an AI system generate under the framework definition?",
+    "expected": "Predictions, recommendations or decisions.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 1,
+    "match": "predict;recommend;decision"
+  },
+  {
+    "id": 2,
+    "type": "text",
+    "question": "Which two components form the framework's composite measure of risk?",
+    "expected": "Probability and magnitude of consequences.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 2,
+    "match": "probabil|likelihood;magnitude|consequence"
+  },
+  {
+    "id": 3,
+    "type": "text",
+    "question": "Define risk tolerance in terms of an organization's readiness.",
+    "expected": "Readiness to bear risk to achieve objectives.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 3,
+    "match": "bear|accept|assume;objective|goal"
+  },
+  {
+    "id": 4,
+    "type": "text",
+    "question": "Which pair forms its base?",
+    "expected": "Valid and reliable.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 4,
+    "match": "valid;reliab",
+    "history": [
+      {
+        "role": "user",
+        "content": "Discuss the trustworthiness diagram in the AI RMF."
+      }
+    ],
+    "standalone": "Which pair of characteristics forms the base of the trustworthiness diagram?"
+  },
+  {
+    "id": 5,
+    "type": "text",
+    "question": "What kind of test sets should be used when measuring accuracy?",
+    "expected": "Realistic test sets representative of expected use.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 5,
+    "match": "representative;use|condition"
+  },
+  {
+    "id": 6,
+    "type": "text",
+    "question": "What does explainability represent in the AI RMF?",
+    "expected": "Mechanisms underlying AI systems' operation.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 6,
+    "match": "mechanism;operat"
+  },
+  {
+    "id": 7,
+    "type": "text",
+    "question": "What three major categories of AI bias does NIST identify?",
+    "expected": "Systemic, computational and statistical, and human-cognitive.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 7,
+    "match": "systemic;computational;statistical;cognitive"
+  },
+  {
+    "id": 8,
+    "type": "text",
+    "question": "How often should organizations evaluate whether the framework improved their ability to manage AI risks?",
+    "expected": "Periodically.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 8,
+    "match": "periodic|regular"
+  },
+  {
+    "id": 9,
+    "type": "text",
+    "question": "Name its four functions.",
+    "expected": "Govern, Map, Measure, Manage.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 9,
+    "match": "govern;map;measure;manage",
+    "history": [
+      {
+        "role": "user",
+        "content": "Let's discuss the AI RMF Core."
+      }
+    ],
+    "standalone": "Name the four functions of the AI RMF Core."
+  },
+  {
+    "id": 10,
+    "type": "text",
+    "question": "Does the framework prescribe a standard template for cross-sectoral profiles?",
+    "expected": "No prescribed template.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 10,
+    "match": "no |not |doesn't|flexib"
+  },
+  {
+    "id": 11,
+    "type": "text",
+    "question": "What two extremes can human-AI configurations span?",
+    "expected": "Fully autonomous to fully manual.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 11,
+    "match": "autonomous;manual"
+  },
+  {
+    "id": 12,
+    "type": "text",
+    "question": "Who can experience negative impact or harm from AI? Name the broadest environmental recipient.",
+    "expected": "The planet.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 2,
+    "match": "planet"
+  },
+  {
+    "id": 13,
+    "type": "table",
+    "question": "Under GOVERN 1.1, what must be understood, managed, and documented?",
+    "expected": "Legal and regulatory requirements involving AI.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 12,
+    "match": "legal;regulator"
+  },
+  {
+    "id": 14,
+    "type": "table",
+    "question": "According to GOVERN 1.3, what determines the needed level of risk management activities?",
+    "expected": "The organization's risk tolerance.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 12,
+    "match": "risk tolerance"
+  },
+  {
+    "id": 15,
+    "type": "table",
+    "question": "What does MAP 1.5 say organizations must determine and document?",
+    "expected": "Organizational risk tolerances.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 13,
+    "match": "risk tolerance"
+  },
+  {
+    "id": 16,
+    "type": "table",
+    "question": "Under MAP 2.2 what limits of an AI system must be documented?",
+    "expected": "The system's knowledge limits.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 13,
+    "match": "knowledge limit|limits of.*knowledge"
+  },
+  {
+    "id": 17,
+    "type": "table",
+    "question": "Which three things does MEASURE 2.1 require documenting during TEVV?",
+    "expected": "Test sets, metrics and details about tools.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 14,
+    "match": "test set;metric;tool"
+  },
+  {
+    "id": 18,
+    "type": "table",
+    "question": "What population must human subjects represent under MEASURE 2.2?",
+    "expected": "The relevant population.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 14,
+    "match": "relevant population"
+  },
+  {
+    "id": 19,
+    "type": "scan",
+    "question": "In Appendix D, is adopting the framework voluntary or mandatory?",
+    "expected": "Voluntary.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 15,
+    "match": "voluntary"
+  },
+  {
+    "id": 20,
+    "type": "scan",
+    "question": "Which process should regularly update the framework in Appendix D attribute 2?",
+    "expected": "Open, transparent and consensus-driven.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 15,
+    "match": "open;transparent"
+  },
+  {
+    "id": 21,
+    "type": "scan",
+    "question": "What kind of language does Appendix D attribute 3 recommend?",
+    "expected": "Clear and plain language.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 15,
+    "match": "clear;plain"
+  },
+  {
+    "id": 22,
+    "type": "scan",
+    "question": "How does it approach prescribing requirements?",
+    "expected": "Outcome-focused and non-prescriptive.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 15,
+    "match": "outcome;non.prescriptive|rather than prescribe",
+    "history": [
+      {
+        "role": "user",
+        "content": "Explain Appendix D attribute 7 of the AI RMF."
+      }
+    ],
+    "standalone": "How does Appendix D attribute 7 describe the approach to prescribing requirements?"
+  },
+  {
+    "id": 23,
+    "type": "scan",
+    "question": "How does Appendix D attribute 9 characterize the framework's position on law and regulation?",
+    "expected": "Law- and regulation-agnostic.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 15,
+    "match": "agnostic"
+  },
+  {
+    "id": 24,
+    "type": "scan",
+    "question": "What kind of document does Appendix D attribute 10 call the AI RMF?",
+    "expected": "A living document.",
+    "source": "AI-RMF-Reader.pdf",
+    "page": 15,
+    "match": "living document"
+  },
+  {
+    "id": 25,
+    "type": "unanswerable",
+    "question": "What is the ISBN of the fictional Blue Comet Cookbook?",
+    "expected": "I don't know. I could not find this in the document.",
+    "source": null,
+    "page": null,
+    "match": ""
+  },
+  {
+    "id": 26,
+    "type": "unanswerable",
+    "question": "How much does an annual AI RMF certification cost in rupees?",
+    "expected": "I don't know. I could not find this in the document.",
+    "source": null,
+    "page": null,
+    "match": ""
+  },
+  {
+    "id": 27,
+    "type": "unanswerable",
+    "question": "Which email address handles student transcript requests?",
+    "expected": "I don't know. I could not find this in the document.",
+    "source": null,
+    "page": null,
+    "match": ""
+  },
+  {
+    "id": 28,
+    "type": "unanswerable",
+    "question": "What exact Celsius temperature is specified for baking sourdough bread?",
+    "expected": "I don't know. I could not find this in the document.",
+    "source": null,
+    "page": null,
+    "match": ""
+  },
+  {
+    "id": 29,
+    "type": "unanswerable",
+    "question": "Which statutory fine in dollars does MAP 1.5 impose for noncompliance?",
+    "expected": "I don't know. I could not find this in the document.",
+    "source": null,
+    "page": null,
+    "match": ""
+  },
+  {
+    "id": 30,
+    "type": "unanswerable",
+    "question": "What time does the last train from Chennai Central depart tonight?",
+    "expected": "I don't know. I could not find this in the document.",
+    "source": null,
+    "page": null,
+    "match": ""
+  }
+]

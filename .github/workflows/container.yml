@@ -16,4 +16,5 @@ jobs:
         run: |
           curl --retry 15 --retry-all-errors --retry-delay 1 -fsS -o /tmp/health.json http://localhost:8000/health || { docker logs m1; exit 1; }
           jq -e '.status == "ok"' /tmp/health.json
-          curl -fsS http://localhost:8000/openapi.json | jq -e '.paths["/chat"].post and .paths["/extract"].post'
+          curl -fsS http://localhost:8000/openapi.json | jq -e '.paths["/chat"].post and .paths["/extract"].post and .paths["/answer"].post'
+          curl -fsS -H 'Content-Type: application/json' -d '{"question":"What temperature bakes sourdough bread?","history":[]}' http://localhost:8000/answer | jq -e '.found == false and .citations == []'

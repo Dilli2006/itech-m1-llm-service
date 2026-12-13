@@ -1,0 +1,107 @@
+[
+  {
+    "page": 1,
+    "original_page": 6,
+    "mupdf_words": 461,
+    "plumber_words": 285
+  },
+  {
+    "page": 2,
+    "original_page": 9,
+    "mupdf_words": 416,
+    "plumber_words": 271
+  },
+  {
+    "page": 3,
+    "original_page": 12,
+    "mupdf_words": 435,
+    "plumber_words": 318
+  },
+  {
+    "page": 4,
+    "original_page": 17,
+    "mupdf_words": 374,
+    "plumber_words": 238
+  },
+  {
+    "page": 5,
+    "original_page": 19,
+    "mupdf_words": 414,
+    "plumber_words": 294
+  },
+  {
+    "page": 6,
+    "original_page": 21,
+    "mupdf_words": 429,
+    "plumber_words": 292
+  },
+  {
+    "page": 7,
+    "original_page": 23,
+    "mupdf_words": 248,
+    "plumber_words": 179
+  },
+  {
+    "page": 8,
+    "original_page": 24,
+    "mupdf_words": 256,
+    "plumber_words": 167
+  },
+  {
+    "page": 9,
+    "original_page": 25,
+    "mupdf_words": 197,
+    "plumber_words": 103
+  },
+  {
+    "page": 10,
+    "original_page": 39,
+    "mupdf_words": 72,
+    "plumber_words": 35
+  },
+  {
+    "page": 11,
+    "original_page": 45,
+    "mupdf_words": 399,
+    "plumber_words": 331
+  },
+  {
+    "page": 12,
+    "original_page": 27,
+    "mupdf_words": 342,
+    "mupdf_tables": 1,
+    "plumber_tables": 0,
+    "native_preview": "n\u2019s risk tolerance. GOVERN 1.4: The risk management process and its outcomes are established through transparent policies, procedures, and other controls based on organizational risk priorities. Categories Subcategories Continued on next page Page 22",
+    "plumber_words": 244
+  },
+  {
+    "page": 13,
+    "original_page": 31,
+    "mupdf_words": 299,
+    "mupdf_tables": 0,
+    "plumber_tables": 0,
+    "native_preview": "ystem output may be utilized and overseen by humans is documented. Documentation provides sufficient information to assist relevant AI actors when making decisions and taking subsequent actions. Categories Subcategories Continued on next page Page 26",
+    "plumber_words": 191
+  },
+  {
+    "page": 14,
+    "original_page": 34,
+    "mupdf_words": 304,
+    "mupdf_tables": 1,
+    "plumber_tables": 0,
+    "native_preview": "URE 2.5: The AI system to be deployed is demonstrated to be valid and reliable. Limitations of the generalizability beyond the conditions under which the technology was developed are documented. Categories Subcategories Continued on next page Page 29",
+    "plumber_words": 197
+  },
+  {
+    "page": 15,
+    "original_page": 47,
+    "mupdf_words": 0,
+    "similarity": {
+      "OCR": 0.9957,
+      "vision": 0.9984
+    },
+    "selected": "vision",
+    "ocr_words": 370,
+    "vision_words": 368
+  }
+]

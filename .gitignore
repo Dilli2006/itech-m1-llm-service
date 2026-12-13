@@ -6,3 +6,5 @@ __pycache__/
 .pytest_cache/
 .vercel/
 dist/
+
+corpus/reranker/__MACOSX/
