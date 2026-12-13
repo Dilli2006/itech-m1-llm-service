@@ -21,7 +21,7 @@ class Controls(unittest.TestCase):
     def test_session_cache_and_limits(self):
         calls = []
 
-        async def stream(provider, prompt, client):
+        async def stream(provider, prompt, client, **options):
             calls.append(provider)
             yield "answer"
 
@@ -84,7 +84,7 @@ class Controls(unittest.TestCase):
         async def check():
             entered, finish = asyncio.Event(), asyncio.Event()
 
-            async def stream(provider, prompt, client):
+            async def stream(provider, prompt, client, **options):
                 yield "first "
                 entered.set()
                 await finish.wait()

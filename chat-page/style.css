@@ -39,3 +39,6 @@ button:disabled{opacity:.6;cursor:wait}
 footer{display:flex;align-items:center;flex-wrap:wrap;gap:9px;border-top:1px solid var(--line);padding-top:15px;margin-top:32px}
 footer span{margin-right:8px}footer i{font-style:normal;color:#687698}
 @media(max-width:520px){.bar{padding:14px 20px}.graphic{display:none}.intro{margin:24px 0 20px}form,#result{padding:17px}.hint{display:none}.actions{justify-content:flex-end}.examples{align-items:flex-start;flex-direction:column}footer{gap:6px}}
+blockquote{margin:18px 0 0;border-left:3px solid #8799eb;padding:4px 16px;color:#465268;font-size:15px}
+blockquote a{color:var(--blue);font-weight:600}
+@media(max-width:520px){.switch{display:flex;flex-wrap:wrap}.switch button{padding:9px 10px;font-size:13px}}

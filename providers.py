@@ -39,7 +39,7 @@ def make_client():
                              limits=httpx.Limits(max_connections=4, max_keepalive_connections=4))
 
 
-async def stream_model(provider, prompt, client):
+async def stream_model(provider, prompt, client, *, instruction=None, output_limit=2048):
     if cooldowns.get(provider, 0) > monotonic():
         raise ProviderError("provider cooling down")
     key = os.getenv(f"{provider.upper()}_API_KEY")
@@ -51,14 +51,18 @@ async def stream_model(provider, prompt, client):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:streamGenerateContent?alt=sse"
         headers = {"x-goog-api-key": key}
         payload = {"contents": [{"parts": [{"text": prompt}]}],
-                   "generationConfig": {"maxOutputTokens": 2048}}
+                   "generationConfig": {"maxOutputTokens": output_limit}}
+        if instruction:
+            payload["systemInstruction"] = {"parts":[{"text":instruction}]}
     else:
         url = ENDPOINTS[provider]
         headers = {"Authorization": f"Bearer {key}"}
-        payload = {"model": model, "stream": True, "max_tokens": 2048,
+        payload = {"model": model, "stream": True, "max_tokens": output_limit,
                    "messages": [{"role": "user", "content": prompt}]}
         if provider == "groq" and model.startswith("openai/gpt-oss"):
             payload["reasoning_effort"] = "low"
+        if instruction:
+            payload["messages"].insert(0, {"role":"system","content":instruction})
         if provider == "groq":
             payload["stream_options"] = {"include_usage": True}
 
